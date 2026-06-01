@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Contact Us - Edumark Education Consultancy</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#f1f4f7",
+                    "surface-container-highest": "#e0e3e6",
+                    "secondary": "#0058bc",
+                    "surface-variant": "#e0e3e6",
+                    "secondary-fixed": "#d8e2ff",
+                    "on-surface-variant": "#45464d",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed-variant": "#3a4664",
+                    "surface-container": "#ebeef1",
+                    "inverse-primary": "#b9c6ea",
+                    "on-surface": "#181c1e",
+                    "surface-alt": "#F5F8FB",
+                    "surface-container-high": "#e5e8eb",
+                    "surface": "#f7fafd",
+                    "secondary-fixed-dim": "#adc6ff",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-container": "#7589b6",
+                    "tertiary-container": "#082047",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#d8e2ff",
+                    "inverse-surface": "#2d3133",
+                    "on-primary-fixed": "#0d1b36",
+                    "navy-muted": "#344871",
+                    "primary-fixed": "#d9e2ff",
+                    "primary-fixed-dim": "#b9c6ea",
+                    "outline": "#75777e",
+                    "primary-container": "#14213d",
+                    "on-secondary": "#ffffff",
+                    "primary": "#000a24",
+                    "on-secondary-fixed-variant": "#004493",
+                    "secondary-container": "#0070eb",
+                    "on-secondary-fixed": "#001a41",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "tertiary": "#000a22",
+                    "inverse-on-surface": "#eef1f4",
+                    "on-tertiary-fixed": "#011a41",
+                    "on-secondary-container": "#fefcff",
+                    "outline-variant": "#c5c6ce",
+                    "surface-tint": "#525e7d",
+                    "on-background": "#181c1e",
+                    "accent-vibrant": "#1877F2",
+                    "surface-dim": "#d7dadd",
+                    "tertiary-fixed-dim": "#b2c6f7",
+                    "on-primary-container": "#7c89aa",
+                    "background": "#f7fafd",
+                    "on-tertiary-fixed-variant": "#32466f",
+                    "navy-deep": "#14213D",
+                    "surface-container-lowest": "#ffffff",
+                    "white": "#FFFFFF",
+                    "surface-bright": "#f7fafd",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-desktop": "80px",
+                    "unit": "4px",
+                    "margin-mobile": "20px",
+                    "max-width": "1280px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-md": ["Hanken Grotesk"],
+                    "label-sm": ["Hanken Grotesk"],
+                    "headline-lg": ["Hanken Grotesk"],
+                    "headline-md": ["Hanken Grotesk"],
+                    "headline-lg-mobile": ["Hanken Grotesk"],
+                    "display": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "label-md": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased">
+
+<!-- Top Navigation Bar -->
+<header class="bg-surface dark:bg-primary border-b border-outline-variant dark:border-outline fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+  <nav class="flex justify-between items-center px-margin-desktop max-w-max-width mx-auto w-full h-20 transition-all duration-300">
+    <a href="index.html" class="flex items-center gap-4 hover:opacity-90 transition-opacity">
+      <img alt="Edumark Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ujqbvIXkR4vV-R8j-RzWmFr-pUYrM4qZ0sJTd5RBHHX1-vFoS4_cPVnvnwSWob3m69x7b44_oMRFFrI3ffmE5UeHEb7ilEbD2hfn2lb8YRuTstfZYqbeoc_qy4S9fKgsCsaX92E5qSKpKPEhZXHafo-QukXypODPqYVfhsnPOwUuMHfSoupk9BTzKVZtavQG2U5ZXpO1JfDNKb_FVMjD435Cgd5zptWTefUJPzH4YhgRnFxduABYW61xmoy"/>
+      <span class="font-headline-md text-headline-md font-bold text-primary dark:text-white">Edumark</span>
+    </a>
+    <div class="hidden md:flex items-center gap-8 h-full">
+      <a id="nav-home" class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant dark:hover:text-secondary-fixed-dim transition-colors duration-200 h-full flex items-center border-b-2 border-transparent" href="index.html">Home</a>
+      <a id="nav-about" class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant dark:hover:text-secondary-fixed-dim transition-colors duration-200 h-full flex items-center border-b-2 border-transparent" href="about.html">About</a>
+      
+      <!-- Destinations Dropdown -->
+      <div class="relative group h-full flex items-center">
+        <button id="nav-destinations" class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant dark:hover:text-secondary-fixed-dim transition-colors duration-200 h-full flex items-center gap-1 border-b-2 border-transparent focus:outline-none">
+          Destinations <span class="material-symbols-outlined text-sm">expand_more</span>
+        </button>
+        <div class="absolute top-[80px] group-hover:top-[70px] left-0 bg-white dark:bg-primary-container border border-outline-variant dark:border-outline py-2 w-48 rounded shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+          <a class="block px-4 py-2 text-sm text-on-surface dark:text-white hover:bg-surface-container dark:hover:bg-primary transition-colors" href="australia.html">Study in Australia</a>
+          <a class="block px-4 py-2 text-sm text-on-surface dark:text-white hover:bg-surface-container dark:hover:bg-primary transition-colors opacity-60 cursor-not-allowed" href="#">Study in Canada (Soon)</a>
+          <a class="block px-4 py-2 text-sm text-on-surface dark:text-white hover:bg-surface-container dark:hover:bg-primary transition-colors opacity-60 cursor-not-allowed" href="#">Study in UK (Soon)</a>
+          <a class="block px-4 py-2 text-sm text-on-surface dark:text-white hover:bg-surface-container dark:hover:bg-primary transition-colors opacity-60 cursor-not-allowed" href="#">Study in USA (Soon)</a>
+        </div>
+      </div>
+      
+      <a id="nav-testprep" class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant dark:hover:text-secondary-fixed-dim transition-colors duration-200 h-full flex items-center border-b-2 border-transparent" href="test-prep.html">Test Prep</a>
+      <a id="nav-services" class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant dark:hover:text-secondary-fixed-dim transition-colors duration-200 h-full flex items-center border-b-2 border-transparent" href="index.html#services">Services</a>
+      <a id="nav-contact" class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant dark:hover:text-secondary-fixed-dim transition-colors duration-200 h-full flex items-center border-b-2 border-transparent" href="contact.html">Contact</a>
+    </div>
+    
+    <div class="flex items-center gap-4">
+      <!-- Dark Mode Toggle Button -->
+      <button id="theme-toggle" class="p-2 rounded-full hover:bg-surface-container-high dark:hover:bg-navy-muted transition-colors focus:outline-none" aria-label="Toggle Theme">
+        <span class="material-symbols-outlined text-on-surface-variant dark:text-white block dark:hidden">dark_mode</span>
+        <span class="material-symbols-outlined text-white hidden dark:block">light_mode</span>
+      </button>
+      <a href="contact.html" class="bg-accent-vibrant text-white px-6 py-3 rounded font-label-md text-label-md font-bold scale-95 hover:scale-100 hover:shadow-md active:scale-95 transition-all text-center">
+        Book Free Counseling
+      </a>
+      
+      <!-- Mobile Menu Toggle -->
+      <button id="mobile-menu-toggle" class="md:hidden p-2 rounded hover:bg-surface-container focus:outline-none">
+        <span class="material-symbols-outlined text-on-surface">menu</span>
+      </button>
+    </div>
+  </nav>
+  
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-surface dark:bg-primary border-t border-outline-variant dark:border-outline px-6 py-4 space-y-4 shadow-lg transition-all duration-300">
+    <a class="block font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant py-2" href="index.html">Home</a>
+    <a class="block font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant py-2" href="about.html">About</a>
+    <div class="space-y-2 py-2">
+      <span class="block text-xs font-bold text-outline uppercase tracking-wider">Destinations</span>
+      <a class="block pl-4 font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant py-1" href="australia.html">Study in Australia</a>
+    </div>
+    <a class="block font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant py-2" href="test-prep.html">Test Prep</a>
+    <a class="block font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant py-2" href="index.html#services">Services</a>
+    <a class="block font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant py-2" href="contact.html">Contact</a>
+  </div>
+</header>
+
+<main class="pt-20">
+    <!-- Start Your Journey Banner -->
+    <section class="relative h-[400px] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-primary-container dark:bg-tertiary-container z-0 opacity-90"></div>
+        <div class="absolute inset-0 z-[-1]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBqOZ532fcdphG3TmkOkNvziFBDurtzHVyzly38hK-YXYKZXbGmaJRXAPwg3LUHHYm_ucHWFepvRD85DbUkCStbSUJN-E33sQFd4oIkVq5u5ANVyZoETBLhENb-X5XUcTvSds82vcd1GEO_1DA2UrCubHUa3TZH81R7iRogvItG2hmQ48pyKYe_Gl4bBZtw-aHxTp2oAXJDyBLRXK67PCYAGqi93cSECLWv4cWVjhecTzzuLbsxh5GSJsVyJFhd3bMZj5zgg7hTAo1H'); background-size: cover; background-position: center;"></div>
+        <div class="relative z-10 text-center px-margin-mobile">
+            <h1 class="font-display text-display text-white mb-4">Start Your Journey</h1>
+            <p class="font-body-lg text-body-lg text-on-primary-container dark:text-on-tertiary-container max-w-2xl mx-auto">
+                Your global education aspirations deserve expert guidance. Connect with our certified consultants today and unlock your future.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact & Inquiry Section -->
+    <section class="max-w-max-width mx-auto px-margin-desktop py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+            <!-- Inquiry Form -->
+            <div class="bg-surface-container-lowest dark:bg-primary-container p-10 rounded-xl border border-outline-variant dark:border-outline text-left">
+                <h2 class="font-headline-lg text-headline-lg text-primary dark:text-white mb-8">Send an Inquiry</h2>
+                <form id="contact-form" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="font-label-md text-label-md text-navy-muted dark:text-outline-variant">Full Name</label>
+                            <input required class="w-full px-4 py-3 border border-outline-variant dark:border-outline rounded bg-white dark:bg-navy-deep dark:text-white focus:ring-1 focus:ring-accent-vibrant focus:border-accent-vibrant outline-none transition-all" placeholder="John Doe" type="text"/>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="font-label-md text-label-md text-navy-muted dark:text-outline-variant">Phone Number</label>
+                            <input required class="w-full px-4 py-3 border border-outline-variant dark:border-outline rounded bg-white dark:bg-navy-deep dark:text-white focus:ring-1 focus:ring-accent-vibrant focus:border-accent-vibrant outline-none transition-all" placeholder="+977 9800000000" type="tel"/>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="font-label-md text-label-md text-navy-muted dark:text-outline-variant">Email Address</label>
+                        <input required class="w-full px-4 py-3 border border-outline-variant dark:border-outline rounded bg-white dark:bg-navy-deep dark:text-white focus:ring-1 focus:ring-accent-vibrant focus:border-accent-vibrant outline-none transition-all" placeholder="john@example.com" type="email"/>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="font-label-md text-label-md text-navy-muted dark:text-outline-variant">Preferred Destination</label>
+                        <div class="relative">
+                            <select name="destination" class="w-full px-4 py-3 border border-outline-variant dark:border-outline rounded bg-white dark:bg-navy-deep dark:text-white focus:ring-1 focus:ring-accent-vibrant focus:border-accent-vibrant outline-none transition-all appearance-none cursor-pointer">
+                                <option>Australia</option>
+                                <option>Canada</option>
+                                <option>USA</option>
+                                <option>UK</option>
+                                <option>New Zealand</option>
+                            </select>
+                            <span class="material-symbols-outlined absolute right-3 top-3 pointer-events-none text-outline">expand_more</span>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="font-label-md text-label-md text-navy-muted dark:text-outline-variant">Your Message</label>
+                        <textarea required class="w-full px-4 py-3 border border-outline-variant dark:border-outline rounded bg-white dark:bg-navy-deep dark:text-white focus:ring-1 focus:ring-accent-vibrant focus:border-accent-vibrant outline-none transition-all" placeholder="How can we help you?" rows="4"></textarea>
+                    </div>
+                    <button class="w-full bg-accent-vibrant text-white font-bold py-4 rounded-lg hover:brightness-110 active:scale-95 transition-all shadow-md" type="submit">Submit Inquiry</button>
+                </form>
+            </div>
+            <!-- Branch Details -->
+            <div class="space-y-10 text-left">
+                <h2 class="font-headline-lg text-headline-lg text-primary dark:text-white">Our Branches</h2>
+                <div class="space-y-8">
+                    <!-- Kathmandu -->
+                    <div class="flex gap-6 group">
+                        <div class="w-12 h-12 bg-secondary-fixed dark:bg-navy-muted flex items-center justify-center rounded-full flex-shrink-0 group-hover:bg-accent-vibrant transition-colors">
+                            <span class="material-symbols-outlined text-secondary dark:text-secondary-fixed-dim group-hover:text-white">location_on</span>
+                        </div>
+                        <div>
+                            <h3 class="font-headline-md text-headline-md text-primary dark:text-white mb-2 font-bold">Kathmandu Branch</h3>
+                            <p class="text-on-surface-variant dark:text-outline-variant font-body-md mb-2">Putalisadak, Kathmandu, Nepal</p>
+                            <p class="text-accent-vibrant dark:text-secondary-fixed-dim font-bold">+977 1 4400000</p>
+                            <p class="text-on-surface-variant dark:text-outline-variant text-label-sm mt-1 italic">Sun - Fri: 10:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                    <!-- Pokhara -->
+                    <div class="flex gap-6 group">
+                        <div class="w-12 h-12 bg-secondary-fixed dark:bg-navy-muted flex items-center justify-center rounded-full flex-shrink-0 group-hover:bg-accent-vibrant transition-colors">
+                            <span class="material-symbols-outlined text-secondary dark:text-secondary-fixed-dim group-hover:text-white">location_on</span>
+                        </div>
+                        <div>
+                            <h3 class="font-headline-md text-headline-md text-primary dark:text-white mb-2 font-bold">Pokhara Branch</h3>
+                            <p class="text-on-surface-variant dark:text-outline-variant font-body-md mb-2">Chipledhunga, Pokhara, Nepal</p>
+                            <p class="text-accent-vibrant dark:text-secondary-fixed-dim font-bold">+977 61 530000</p>
+                            <p class="text-on-surface-variant dark:text-outline-variant text-label-sm mt-1 italic">Sun - Fri: 10:00 AM - 5:30 PM</p>
+                        </div>
+                    </div>
+                    <!-- Butwal -->
+                    <div class="flex gap-6 group">
+                        <div class="w-12 h-12 bg-secondary-fixed dark:bg-navy-muted flex items-center justify-center rounded-full flex-shrink-0 group-hover:bg-accent-vibrant transition-colors">
+                            <span class="material-symbols-outlined text-secondary dark:text-secondary-fixed-dim group-hover:text-white">location_on</span>
+                        </div>
+                        <div>
+                            <h3 class="font-headline-md text-headline-md text-primary dark:text-white mb-2 font-bold">Butwal Branch</h3>
+                            <p class="text-on-surface-variant dark:text-outline-variant font-body-md mb-2">Milanchowk, Butwal, Nepal</p>
+                            <p class="text-accent-vibrant dark:text-secondary-fixed-dim font-bold">+977 71 540000</p>
+                            <p class="text-on-surface-variant dark:text-outline-variant text-label-sm mt-1 italic">Sun - Fri: 10:00 AM - 5:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Integration Section -->
+    <section class="bg-surface-container-low dark:bg-navy-deep py-1">
+        <div class="h-[500px] w-full relative">
+            <div class="absolute inset-0 grayscale contrast-125 opacity-40 pointer-events-none" style="background-image: radial-gradient(#0058bc 0.5px, transparent 0.5px); background-size: 20px 20px;"></div>
+            <div class="w-full h-full" data-location="Kathmandu, Nepal">
+                <iframe allowfullscreen="" class="w-full h-full border-0 grayscale hover:grayscale-0 transition-all duration-700" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d113032.292376918!2d85.2561563725556!3d27.708688404285747!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb198a307baabf%3A0xb5137c1bf18db1ea!2sKathmandu%2044600!5e0!3m2!1sen!2snp!4v1700000000000!5m2!1sen!2snp"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet Your Academic Mentors Section -->
+    <section class="max-w-max-width mx-auto px-margin-desktop py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+            <div class="lg:col-span-5 order-2 lg:order-1 text-left">
+                <div class="relative">
+                    <img alt="Academic Mentors" class="rounded-xl w-full aspect-square object-cover shadow-xl" src="https://lh3.googleusercontent.com/aida/ADBb0uhi1vWTyjpaJ6A72xshwAAMvaW8rbe6uVyVkXTu_7dgUkec5KcZPETfuwx0W5JTZGbJbbSSIBy4lPpWFesXtTU-XmLRg0RWLB4ZKhzoZLoC8de2F11RFpbj6JHyUPQ4Uoyn2vdidZZOMDRaWYbOpwlmN3HjVi-3dfpIioYvAVvlKPWX0dlFNlI-MkS95iHTQ9UoHNzkNaCcjZ09NG4Wx5gm3ot79ywvLszJyQCE12cfVLJ-k9nZylrDETYc"/>
+                    <div class="absolute -bottom-6 -right-6 bg-accent-vibrant text-white p-8 rounded-lg shadow-lg">
+                        <p class="font-display text-headline-lg">15+</p>
+                        <p class="font-label-md text-label-md uppercase tracking-widest">Years Experience</p>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-7 order-1 lg:order-2 space-y-8 text-left">
+                <h2 class="font-display text-display text-primary dark:text-white">Meet Your Academic Mentors</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant dark:text-outline-variant">
+                    Our team isn't just counselors; they are globally recognized experts with decades of collective experience in international education placement. We pride ourselves on ethical counseling and professional integrity.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="p-6 bg-white dark:bg-primary-container border border-outline-variant dark:border-outline rounded flex items-center gap-4">
+                        <div class="w-12 h-12 flex-shrink-0 bg-primary-container dark:bg-navy-deep text-white flex items-center justify-center rounded">
+                            <span class="font-bold text-lg">QEAC</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-primary dark:text-white">QEAC Certified</p>
+                            <p class="text-label-sm text-on-surface-variant dark:text-outline-variant">Qualified Education Agent Counselors</p>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-white dark:bg-primary-container border border-outline-variant dark:border-outline rounded flex items-center gap-4">
+                        <div class="w-12 h-12 flex-shrink-0 bg-secondary-container dark:bg-navy-muted text-white flex items-center justify-center rounded">
+                            <span class="font-bold text-lg">PIER</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-primary dark:text-white">PIER Verified</p>
+                            <p class="text-label-sm text-on-surface-variant dark:text-outline-variant">Professional International Education Resources</p>
+                        </div>
+                    </div>
+                </div>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-accent-vibrant" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body-md dark:text-white">One-on-one tailored academic mapping</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-accent-vibrant" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body-md dark:text-white">Deep institutional knowledge and university networks</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-accent-vibrant" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body-md dark:text-white">Comprehensive visa processing &amp; mock interviews</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accreditation Logo Strip -->
+    <section class="bg-surface-container-highest dark:bg-navy-deep py-12 border-t border-b border-outline-variant dark:border-outline">
+        <div class="max-w-max-width mx-auto px-margin-desktop">
+            <p class="text-center font-label-md text-label-md uppercase tracking-[0.2em] text-navy-muted dark:text-outline-variant mb-10">Global Accreditations &amp; Partners</p>
+            <div class="flex flex-wrap justify-center items-center gap-16 opacity-60 dark:opacity-85 grayscale hover:grayscale-0 transition-all">
+                <img class="h-12 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACYXaDsWSgwr3ogu6wDeqS9UopReosvw9ZyK2FJFdbcPA5emxAOd2TyUj2u21Z6A70TQuOwG87KizAyaqrfqzPHALcO3IwqtghS-ggq7iLUedby_pP7ytqqOmiQiy-wC91_gSQ4-_zmCmcP08P9PEKyFevW7YxIQrLMXnZjs6fGu6CcT-XROvma1nvv4OpuWGKoV6QQEftnbLp8VOriv-m77eeydhz-t8Aaqy_mOhuPEQy9JXmGgRzux5nfQ4HBW6613hsS1PBzvRS"/>
+                <img class="h-12 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3IaHqh_gSF9bGxYTouua9wCIRPCggOk_V2sod6kJaZjYMT80vamF4Ru1ryuJMoAGWD1xMRZDeqadY21x4fS55_w_Ha10dKNqDP4tSoXGXPtHnZWLCWQtvKNefI0s7CPYhIlsSDt3qUQKzVnzTg8oWiZiff8aHRKU4jv7S-Gi2_fPZf8zbWFqhpVDftRqaj9__WNsf35ppeOwvtQ-FrRZG3Z_PYMOXEJ-RO7bM1f8_V04aT9DdAx6RC-MIQC0Pin01USoc1wDVGg36"/>
+                <img class="h-12 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBA-M11CpElUFRcj_og3YrKoFQ5HuwABC0DG72uqzIruog6aJYycIjXHaowJ8j4NDyHI4mLibEbxLEperZ5QNWoKHtmb3TTUsdt5C-1SPEcSoqnJQO74BfTLDEf5ZSfyPoXXHskVLTbH1xdo1u6bJvREgdc6kAAWDYS6NLK_p6a35-qxY9wBJGYIKLTcRvPyAGy-qU9HGv0bqjpc7OcW2gRD_KhAmxJnvdRo2O9OZIw6PrQBltAxtwf4IzMKaikDYKXCKH1hWv6omIZ"/>
+                <img class="h-12 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdOZIQHiyx3Ydfo-MlpCisxFllmSqK8DWsYJ1gvKPbi-xRmjzL-Sq_5mjNw8ZIg4tLBoXpSjivtxrtXfpsYARwuwpOYfvQrW6x6QHKd8p6h84TSvarESdhRr_FKyq3pSk7vzWkf9ovOb6frddMlMKGyIN6u1jiVrMtlhSUqxgmORXTBV2o-JRsgRR9QNBnK1etyvSuRcb884nHw7T5UqknXevh3Nglzw_oBxFLwNGKe52hHv_DBciL1vQPHSxQUIp1q3SEV8Do3Bjs"/>
+                <img class="h-12 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlEFsCE7R1f99zPQC6hl7RhLMk9no85a0UEy6zgEfoCSsuZS8gBz691zG4IQqiyA2JGAR7tKlw7gLYSgG5QsXhiC06gAHR_bE-8z5Zbzxj0vGYdj6XNwnAu4HWPsrfRxj5yA7EuOOR9zlu7h98agLumURvYnbcqfmP-e0HU81sp51y6iRClZIpIHCb_ZHOqETZ5QoQP_a8mLhR3ST4S54EOhFiEp3q9VJsUEgTE-kvmdMJ3eOr9JTL4xz4has4-MDxh2Xp_-RyXCpX"/>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-primary dark:bg-tertiary-container text-on-primary dark:text-on-tertiary-container mt-24">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-16 max-w-max-width mx-auto w-full text-left">
+    <div class="space-y-6">
+      <div class="flex items-center gap-3">
+        <img alt="Edumark Logo" class="h-10 w-auto object-contain brightness-0 invert" src="https://lh3.googleusercontent.com/aida/ADBb0ujqbvIXkR4vV-R8j-RzWmFr-pUYrM4qZ0sJTd5RBHHX1-vFoS4_cPVnvnwSWob3m69x7b44_oMRFFrI3ffmE5UeHEb7ilEbD2hfn2lb8YRuTstfZYqbeoc_qy4S9fKgsCsaX92E5qSKpKPEhZXHafo-QukXypODPqYVfhsnPOwUuMHfSoupk9BTzKVZtavQG2U5ZXpO1JfDNKb_FVMjD435Cgd5zptWTefUJPzH4YhgRnFxduABYW61xmoy"/>
+        <span class="font-headline-md text-headline-md font-bold text-white">Edumark</span>
+      </div>
+      <p class="text-on-primary-container dark:text-outline-variant font-body-md">Empowering students through global education and expert consultancy services since 2010.</p>
+      <div class="flex gap-4">
+        <span class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-secondary-fixed hover:text-primary transition-colors cursor-pointer"><span class="material-symbols-outlined">public</span></span>
+        <span class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-secondary-fixed hover:text-primary transition-colors cursor-pointer"><span class="material-symbols-outlined">alternate_email</span></span>
+        <span class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-secondary-fixed hover:text-primary transition-colors cursor-pointer"><span class="material-symbols-outlined">chat_bubble</span></span>
+      </div>
+    </div>
+    <div>
+      <h4 class="text-white font-bold mb-6 uppercase tracking-wider font-body-lg">Our Offices</h4>
+      <ul class="space-y-3">
+        <li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md" href="contact.html">Kathmandu Branch</a></li>
+        <li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md" href="contact.html">Pokhara Branch</a></li>
+        <li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md" href="contact.html">Butwal Branch</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white font-bold mb-6 uppercase tracking-wider font-body-lg">Quick Links</h4>
+      <ul class="space-y-3">
+        <li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md" href="about.html">About Us</a></li>
+        <li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md" href="australia.html">Study in Australia</a></li>
+        <li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md" href="test-prep.html">Test Preparation</a></li>
+        <li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md" href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white font-bold mb-6 uppercase tracking-wider font-body-lg">Contact Us</h4>
+      <div class="space-y-4 text-on-primary-container dark:text-outline-variant font-body-md">
+        <p class="flex items-center gap-3"><span class="material-symbols-outlined text-sm">phone</span> +977-1-4400000</p>
+        <p class="flex items-center gap-3"><span class="material-symbols-outlined text-sm">mail</span> info@edumark.edu.np</p>
+        <p class="flex items-center gap-3"><span class="material-symbols-outlined text-sm">schedule</span> Mon - Fri: 10AM - 6PM</p>
+      </div>
+    </div>
+  </div>
+  <div class="border-t border-outline/20 px-margin-desktop py-8 max-w-max-width mx-auto">
+    <p class="text-center text-on-primary-container dark:text-outline-variant text-sm">© 2026 Edumark Education Consultancy. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+    // Theme toggle logic
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const htmlElement = document.documentElement;
+
+    // Check saved theme or system preference
+    if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        htmlElement.classList.add('dark');
+        htmlElement.classList.remove('light');
+    } else {
+        htmlElement.classList.add('light');
+        htmlElement.classList.remove('dark');
+    }
+
+    themeToggleBtn.addEventListener('click', function() {
+        if (htmlElement.classList.contains('dark')) {
+            htmlElement.classList.remove('dark');
+            htmlElement.classList.add('light');
+            localStorage.setItem('color-theme', 'light');
+        } else {
+            htmlElement.classList.remove('light');
+            htmlElement.classList.add('dark');
+            localStorage.setItem('color-theme', 'dark');
+        }
+    });
+
+    // Mobile menu toggle
+    const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuToggle.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+
+    // Sticky header adjust
+    window.addEventListener('scroll', () => {
+        const header = document.querySelector('header');
+        const nav = header.querySelector('nav');
+        if (window.scrollY > 20) {
+            header.classList.add('shadow-md');
+            nav.classList.replace('h-20', 'h-16');
+            const dropdown = document.querySelector('.absolute.top-\\[80px\\]');
+            if (dropdown) {
+                dropdown.classList.replace('top-[80px]', 'top-[64px]');
+                dropdown.classList.replace('group-hover:top-[70px]', 'group-hover:top-[60px]');
+            }
+        } else {
+            header.classList.remove('shadow-md');
+            nav.classList.replace('h-16', 'h-20');
+            const dropdown = document.querySelector('.absolute.top-\\[64px\\]');
+            if (dropdown) {
+                dropdown.classList.replace('top-[64px]', 'top-[80px]');
+                dropdown.classList.replace('group-hover:top-[60px]', 'group-hover:top-[70px]');
+            }
+        }
+    });
+
+    // Active link highlighting
+    document.getElementById('nav-contact').classList.add('text-accent-vibrant', 'dark:text-secondary-fixed-dim', 'font-bold', 'border-accent-vibrant');
+
+    // Smooth form focus transitions
+    const inputs = document.querySelectorAll('input, select, textarea');
+    inputs.forEach(input => {
+        input.addEventListener('focus', () => {
+            input.parentElement.querySelector('label')?.classList.add('text-accent-vibrant', 'dark:text-secondary-fixed-dim');
+        });
+        input.addEventListener('blur', () => {
+            input.parentElement.querySelector('label')?.classList.remove('text-accent-vibrant', 'dark:text-secondary-fixed-dim');
+        });
+    });
+
+    // Form submission animation
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const button = this.querySelector('button[type="submit"]');
+        const originalText = button.textContent;
+        button.disabled = true;
+        button.innerHTML = '<span class="material-symbols-outlined animate-spin align-middle text-sm mr-2">sync</span> Submitting...';
+        
+        setTimeout(() => {
+            button.innerHTML = '<span class="material-symbols-outlined align-middle text-sm mr-2">check_circle</span> Submitted Successfully!';
+            button.className = 'w-full bg-green-600 text-white font-bold py-4 rounded-lg transition-colors';
+            
+            setTimeout(() => {
+                button.disabled = false;
+                button.textContent = originalText;
+                button.className = 'w-full bg-accent-vibrant text-white font-bold py-4 rounded-lg hover:brightness-110 active:scale-95 transition-all shadow-md';
+                this.reset();
+            }, 3000);
+        }, 1500);
+    });
+
+    // Parse URL params for pre-filling search inquiry
+    const urlParams = new URLSearchParams(window.location.search);
+    const destinationParam = urlParams.get('destination');
+    if (destinationParam) {
+        const destSelect = document.querySelector('select[name="destination"]');
+        if (destSelect) {
+            for (let option of destSelect.options) {
+                if (option.value.toLowerCase() === destinationParam.toLowerCase()) {
+                    option.selected = true;
+                    break;
+                }
+            }
+        }
+    }
+</script>
+</body>
+</html>

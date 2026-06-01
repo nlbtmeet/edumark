@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>About Us - Edumark Education Consultancy</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f1f4f7",
+                        "surface-container-highest": "#e0e3e6",
+                        "secondary": "#0058bc",
+                        "surface-variant": "#e0e3e6",
+                        "secondary-fixed": "#d8e2ff",
+                        "on-surface-variant": "#45464d",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#3a4664",
+                        "surface-container": "#ebeef1",
+                        "inverse-primary": "#b9c6ea",
+                        "on-surface": "#181c1e",
+                        "surface-alt": "#F5F8FB",
+                        "surface-container-high": "#e5e8eb",
+                        "surface": "#f7fafd",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#7589b6",
+                        "tertiary-container": "#082047",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#d8e2ff",
+                        "inverse-surface": "#2d3133",
+                        "on-primary-fixed": "#0d1b36",
+                        "navy-muted": "#344871",
+                        "primary-fixed": "#d9e2ff",
+                        "primary-fixed-dim": "#b9c6ea",
+                        "outline": "#75777e",
+                        "primary-container": "#14213d",
+                        "on-secondary": "#ffffff",
+                        "primary": "#000a24",
+                        "on-secondary-fixed-variant": "#004493",
+                        "secondary-container": "#0070eb",
+                        "on-secondary-fixed": "#001a41",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#000a22",
+                        "inverse-on-surface": "#eef1f4",
+                        "on-tertiary-fixed": "#011a41",
+                        "on-secondary-container": "#fefcff",
+                        "outline-variant": "#c5c6ce",
+                        "surface-tint": "#525e7d",
+                        "on-background": "#181c1e",
+                        "accent-vibrant": "#1877F2",
+                        "surface-dim": "#d7dadd",
+                        "tertiary-fixed-dim": "#b2c6f7",
+                        "on-primary-container": "#7c89aa",
+                        "background": "#f7fafd",
+                        "on-tertiary-fixed-variant": "#32466f",
+                        "navy-deep": "#14213D",
+                        "surface-container-lowest": "#ffffff",
+                        "white": "#FFFFFF",
+                        "surface-bright": "#f7fafd",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "80px",
+                        "unit": "4px",
+                        "margin-mobile": "20px",
+                        "max-width": "1280px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Hanken Grotesk"],
+                        "display": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased">
+
+<!-- Top Navigation Bar -->
+<header class="bg-surface dark:bg-primary border-b border-outline-variant dark:border-outline fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+  <nav class="flex justify-between items-center px-margin-desktop max-w-max-width mx-auto w-full h-20 transition-all duration-300">
+    <a href="index.html" class="flex items-center gap-4 hover:opacity-90 transition-opacity">
+      <img alt="Edumark Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ujqbvIXkR4vV-R8j-RzWmFr-pUYrM4qZ0sJTd5RBHHX1-vFoS4_cPVnvnwSWob3m69x7b44_oMRFFrI3ffmE5UeHEb7ilEbD2hfn2lb8YRuTstfZYqbeoc_qy4S9fKgsCsaX92E5qSKpKPEhZXHafo-QukXypODPqYVfhsnPOwUuMHfSoupk9BTzKVZtavQG2U5ZXpO1JfDNKb_FVMjD435Cgd5zptWTefUJPzH4YhgRnFxduABYW61xmoy"/>
+      <span class="font-headline-md text-headline-md font-bold text-primary dark:text-white">Edumark</span>
+    </a>
+    <div class="hidden md:flex items-center gap-8 h-full">
+      <a id="nav-home" class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant dark:hover:text-secondary-fixed-dim transition-colors duration-200 h-full flex items-center border-b-2 border-transparent" href="index.html">Home</a>
+      <a id="nav-about" class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant dark:hover:text-secondary-fixed-dim transition-colors duration-200 h-full flex items-center border-b-2 border-transparent" href="about.html">About</a>
+      
+      <!-- Destinations Dropdown -->
+      <div class="relative group h-full flex items-center">
+        <button id="nav-destinations" class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant dark:hover:text-secondary-fixed-dim transition-colors duration-200 h-full flex items-center gap-1 border-b-2 border-transparent focus:outline-none">
+          Destinations <span class="material-symbols-outlined text-sm">expand_more</span>
+        </button>
+        <div class="absolute top-[80px] group-hover:top-[70px] left-0 bg-white dark:bg-primary-container border border-outline-variant dark:border-outline py-2 w-48 rounded shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+          <a class="block px-4 py-2 text-sm text-on-surface dark:text-white hover:bg-surface-container dark:hover:bg-primary transition-colors" href="australia.html">Study in Australia</a>
+          <a class="block px-4 py-2 text-sm text-on-surface dark:text-white hover:bg-surface-container dark:hover:bg-primary transition-colors opacity-60 cursor-not-allowed" href="#">Study in Canada (Soon)</a>
+          <a class="block px-4 py-2 text-sm text-on-surface dark:text-white hover:bg-surface-container dark:hover:bg-primary transition-colors opacity-60 cursor-not-allowed" href="#">Study in UK (Soon)</a>
+          <a class="block px-4 py-2 text-sm text-on-surface dark:text-white hover:bg-surface-container dark:hover:bg-primary transition-colors opacity-60 cursor-not-allowed" href="#">Study in USA (Soon)</a>
+        </div>
+      </div>
+      
+      <a id="nav-testprep" class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant dark:hover:text-secondary-fixed-dim transition-colors duration-200 h-full flex items-center border-b-2 border-transparent" href="test-prep.html">Test Prep</a>
+      <a id="nav-services" class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant dark:hover:text-secondary-fixed-dim transition-colors duration-200 h-full flex items-center border-b-2 border-transparent" href="index.html#services">Services</a>
+      <a id="nav-contact" class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant dark:hover:text-secondary-fixed-dim transition-colors duration-200 h-full flex items-center border-b-2 border-transparent" href="contact.html">Contact</a>
+    </div>
+    
+    <div class="flex items-center gap-4">
+      <!-- Dark Mode Toggle Button -->
+      <button id="theme-toggle" class="p-2 rounded-full hover:bg-surface-container-high dark:hover:bg-navy-muted transition-colors focus:outline-none" aria-label="Toggle Theme">
+        <span class="material-symbols-outlined text-on-surface-variant dark:text-white block dark:hidden">dark_mode</span>
+        <span class="material-symbols-outlined text-white hidden dark:block">light_mode</span>
+      </button>
+      <a href="contact.html" class="bg-accent-vibrant text-white px-6 py-3 rounded font-label-md text-label-md font-bold scale-95 hover:scale-100 hover:shadow-md active:scale-95 transition-all text-center">
+        Book Free Counseling
+      </a>
+      
+      <!-- Mobile Menu Toggle -->
+      <button id="mobile-menu-toggle" class="md:hidden p-2 rounded hover:bg-surface-container focus:outline-none">
+        <span class="material-symbols-outlined text-on-surface">menu</span>
+      </button>
+    </div>
+  </nav>
+  
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-surface dark:bg-primary border-t border-outline-variant dark:border-outline px-6 py-4 space-y-4 shadow-lg transition-all duration-300">
+    <a class="block font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant py-2" href="index.html">Home</a>
+    <a class="block font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant py-2" href="about.html">About</a>
+    <div class="space-y-2 py-2">
+      <span class="block text-xs font-bold text-outline uppercase tracking-wider">Destinations</span>
+      <a class="block pl-4 font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant py-1" href="australia.html">Study in Australia</a>
+    </div>
+    <a class="block font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant py-2" href="test-prep.html">Test Prep</a>
+    <a class="block font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant py-2" href="index.html#services">Services</a>
+    <a class="block font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant py-2" href="contact.html">Contact</a>
+  </div>
+</header>
+
+<main class="pt-20">
+    <!-- About Hero Section -->
+    <section class="bg-surface-alt dark:bg-primary py-16 md:py-24 overflow-hidden text-left">
+        <div class="max-w-max-width mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+            <div class="space-y-6">
+                <span class="inline-block px-3 py-1 bg-secondary-fixed dark:bg-navy-muted text-on-secondary-fixed dark:text-white text-label-sm font-label-sm rounded uppercase tracking-wider">Who We Are</span>
+                <h1 class="font-display text-display text-primary dark:text-white leading-tight">Empowering Your Academic Journeys Since 2010</h1>
+                <p class="font-body-lg text-body-lg text-on-surface-variant dark:text-outline-variant">Edumark is Nepal's premier education consultancy. We bridge the gap between ambitious Nepalese students and world-class universities, ensuring academic success and secure visa placements.</p>
+                <div class="flex gap-4">
+                    <a href="contact.html" class="bg-accent-vibrant text-white px-8 py-4 rounded font-label-md text-label-md font-bold hover:bg-secondary transition-colors text-center shadow-md">Book a Consultation</a>
+                    <a href="#credentials" class="border-2 border-primary dark:border-white text-primary dark:text-white px-8 py-4 rounded font-label-md text-label-md font-bold hover:bg-surface-container dark:hover:bg-navy-muted transition-all text-center">Our Credentials</a>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="absolute -top-10 -right-10 w-64 h-64 bg-secondary-fixed/30 rounded-full blur-3xl"></div>
+                <div class="relative rounded-xl overflow-hidden border border-outline-variant dark:border-outline shadow-lg transform -rotate-1 hover:rotate-0 transition-transform duration-500">
+                    <img alt="Our Team Counseling" class="w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGFekbbYf4N4sgldTLHjaEHMmc3gZPwsElpRWtwOgAP-GL0lXy3QsLJoEqXhdF2WbXS8t9tFdh7n98MM3dqLd4h3ZIUiLCDkjmn-1q9ijmWrfoFFWGXNczA03BBumndYNXKZxaZlFQcPuRU7XUB7k_P5yJQoWeRjFXF1TYnUDfw7yJ0GKuBcmpuxOZ7XX9LNc2UUA3j0axIx2fIKPmnrNAzlLmDWjiAyQfxXi44ETSQg5OEMfxCi8Id0iDY3jZLt6_nFQofiPjy74h"/>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section class="py-24 bg-white dark:bg-navy-deep text-left">
+        <div class="max-w-max-width mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-16">
+            <div class="space-y-6 p-8 bg-surface-alt dark:bg-primary-container rounded-2xl border border-outline-variant dark:border-outline">
+                <div class="w-12 h-12 bg-accent-vibrant text-white rounded-full flex items-center justify-center">
+                    <span class="material-symbols-outlined">track_changes</span>
+                </div>
+                <h3 class="font-headline-lg text-headline-lg text-primary dark:text-white font-bold">Our Mission</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant leading-relaxed">
+                    To deliver ethical, transparent, and certified counseling, mapping each student's career aspirations to the finest international academic institutions. We simplify study abroad processing with precision, integrity, and client-first care.
+                </p>
+            </div>
+            <div class="space-y-6 p-8 bg-surface-alt dark:bg-primary-container rounded-2xl border border-outline-variant dark:border-outline">
+                <div class="w-12 h-12 bg-secondary text-white rounded-full flex items-center justify-center">
+                    <span class="material-symbols-outlined">visibility</span>
+                </div>
+                <h3 class="font-headline-lg text-headline-lg text-primary dark:text-white font-bold">Our Vision</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant leading-relaxed">
+                    To be the leading authority in international education consultancy in Nepal, recognized for our high visa success rates, ethical practices, and key university partnerships that foster global success for generations.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Counselors Profiles -->
+    <section class="py-24 bg-surface dark:bg-primary text-left">
+        <div class="max-w-max-width mx-auto px-margin-desktop">
+            <div class="text-center mb-16">
+                <h2 class="font-headline-lg text-headline-lg text-primary dark:text-white mb-4">Our Leadership &amp; Consultants</h2>
+                <div class="w-20 h-1 bg-accent-vibrant mx-auto"></div>
+                <p class="text-on-surface-variant dark:text-outline-variant mt-4 max-w-2xl mx-auto">Our team consists of QEAC, PIER and ITAC certified advisors with years of placement expertise.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                <!-- Counselor 1 -->
+                <div class="bg-white dark:bg-primary-container border border-outline-variant dark:border-outline rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all">
+                    <img class="w-full h-80 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYRYaS-T93nA82frbNz5cNqzGDt9c7-MbIK9Dl6y-bRmQk0R7N1siasbj5YI5V83uzmBIzSgjXUk6AjrtuwWwS_lnww1puy8ZvLip4AXa4JkVYm9jpsxqvZAQSKGgeXhaRo4yuLuN3cnnJyQMqPBmsvFrEdCxnYiQEd-fiu3vrxPncx1mwNPqb7SKr0FuHmd12Wm0FjDOqgjXLtzcXdB3dvsgsh-CQFDJdqM69S3t0INurPhXr7D-8QkH8gG-AYdtd1bZEyqFCtWPZ" alt="Senior Counselor"/>
+                    <div class="p-6">
+                        <span class="text-xs bg-secondary-fixed dark:bg-navy-muted text-secondary dark:text-white font-bold px-2.5 py-1 rounded uppercase tracking-wider">Founder / CEO</span>
+                        <h4 class="font-headline-md text-headline-md text-primary dark:text-white mt-3 font-bold">Ramesh Karki</h4>
+                        <p class="text-sm text-accent-vibrant dark:text-secondary-fixed-dim mt-1 font-bold">QEAC Registered Counselor (No. Q905)</p>
+                        <p class="text-on-surface-variant dark:text-outline-variant text-sm mt-3">Over 15 years of industry experience helping Nepalese students build their careers in Australia, UK, and USA.</p>
+                    </div>
+                </div>
+                <!-- Counselor 2 -->
+                <div class="bg-white dark:bg-primary-container border border-outline-variant dark:border-outline rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all">
+                    <img class="w-full h-80 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKk8RYKiZic8BYjp-tMv0aUHgrF1GNqUkI6UPWA4-77PtmCJMLpcZRBFwpfXRaz_xHSq29E6s--u-3iOikGKB_cQnpXhuIyZIbUKouMih7PW6MvUxQPmWOWKE7awNR7oxqf7Iz7IFOXhVuQTF3gjgNCHoMPTLQIJzVoCeWafOUh47L7dcqHikuszb3MWO9kSBcjETjxffUlHZlF0E9m3fAZgJks_BAMyrP3ZOe9yOAIBevOyacVsl6z9yCAhXZSF9In2v7pWMY7I2t" alt="Lead Trainer"/>
+                    <div class="p-6">
+                        <span class="text-xs bg-secondary-fixed dark:bg-navy-muted text-secondary dark:text-white font-bold px-2.5 py-1 rounded uppercase tracking-wider">Academic Lead</span>
+                        <h4 class="font-headline-md text-headline-md text-primary dark:text-white mt-3 font-bold">Sunita Gurung</h4>
+                        <p class="text-sm text-accent-vibrant dark:text-secondary-fixed-dim mt-1 font-bold">Lead IELTS/PTE Trainer</p>
+                        <p class="text-on-surface-variant dark:text-outline-variant text-sm mt-3">British Council and IDP certified trainer with over 8 years of test prep coaching, helping hundreds achieve 8.0+ IELTS scores.</p>
+                    </div>
+                </div>
+                <!-- Counselor 3 -->
+                <div class="bg-white dark:bg-primary-container border border-outline-variant dark:border-outline rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all">
+                    <img class="w-full h-80 object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhi1vWTyjpaJ6A72xshwAAMvaW8rbe6uVyVkXTu_7dgUkec5KcZPETfuwx0W5JTZGbJbbSSIBy4lPpWFesXtTU-XmLRg0RWLB4ZKhzoZLoC8de2F11RFpbj6JHyUPQ4Uoyn2vdidZZOMDRaWYbOpwlmN3HjVi-3dfpIioYvAVvlKPWX0dlFNlI-MkS95iHTQ9UoHNzkNaCcjZ09NG4Wx5gm3ot79ywvLszJyQCE12cfVLJ-k9nZylrDETYc" alt="Visa Officer"/>
+                    <div class="p-6">
+                        <span class="text-xs bg-secondary-fixed dark:bg-navy-muted text-secondary dark:text-white font-bold px-2.5 py-1 rounded uppercase tracking-wider">Visa Operations</span>
+                        <h4 class="font-headline-md text-headline-md text-primary dark:text-white mt-3 font-bold">Bipul Thapa</h4>
+                        <p class="text-sm text-accent-vibrant dark:text-secondary-fixed-dim mt-1 font-bold">Senior Visa Processing Officer</p>
+                        <p class="text-on-surface-variant dark:text-outline-variant text-sm mt-3">Specialist in student visa documentations, financial mapping, and SOP drafting. Boasts a 99% visa grant approval record.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credentials Section -->
+    <section id="credentials" class="py-24 bg-white dark:bg-navy-deep text-left">
+        <div class="max-w-max-width mx-auto px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="font-headline-lg text-headline-lg text-primary dark:text-white mb-6">Our Certifications &amp; Government Registrations</h2>
+                <p class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant mb-10 leading-relaxed">
+                    Edumark is fully authorized by the Ministry of Education, Science and Technology (MoEST) of Nepal. We comply strictly with ethical advising guidelines and maintain professional registrations to offer top-tier placements.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="flex gap-4 items-start p-4 bg-surface dark:bg-primary-container rounded border border-outline-variant dark:border-outline">
+                        <span class="material-symbols-outlined text-accent-vibrant text-3xl">verified</span>
+                        <div>
+                            <h5 class="font-bold text-primary dark:text-white">MoEST Nepal</h5>
+                            <p class="text-xs text-on-surface-variant dark:text-outline-variant mt-1">Officially licensed consulting body.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-start p-4 bg-surface dark:bg-primary-container rounded border border-outline-variant dark:border-outline">
+                        <span class="material-symbols-outlined text-accent-vibrant text-3xl">verified</span>
+                        <div>
+                            <h5 class="font-bold text-primary dark:text-white">ECAN Member</h5>
+                            <p class="text-xs text-on-surface-variant dark:text-outline-variant mt-1">Ethical Consultancies Association of Nepal member.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-start p-4 bg-surface dark:bg-primary-container rounded border border-outline-variant dark:border-outline">
+                        <span class="material-symbols-outlined text-accent-vibrant text-3xl">verified</span>
+                        <div>
+                            <h5 class="font-bold text-primary dark:text-white">QEAC Registered</h5>
+                            <p class="text-xs text-on-surface-variant dark:text-outline-variant mt-1">Qualified Education Agent Counselors.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-start p-4 bg-surface dark:bg-primary-container rounded border border-outline-variant dark:border-outline">
+                        <span class="material-symbols-outlined text-accent-vibrant text-3xl">verified</span>
+                        <div>
+                            <h5 class="font-bold text-primary dark:text-white">ICEF Agency</h5>
+                            <p class="text-xs text-on-surface-variant dark:text-outline-variant mt-1">Global ICEF vetted consultancy status.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-surface-container-low dark:bg-primary-container p-8 rounded-2xl border border-outline-variant dark:border-outline relative overflow-hidden">
+                <h4 class="font-headline-md text-headline-md text-primary dark:text-white mb-6 font-bold">Why Accreditations Matter?</h4>
+                <p class="text-on-surface-variant dark:text-outline-variant text-sm mb-6 leading-relaxed">
+                    By choosing an accredited consultancy like Edumark, you safeguard your academic and financial future. Certified advisors prevent misinformation regarding university fees, visa terms, and living costs, ensuring a smooth path to enrollment.
+                </p>
+                <div class="border-t border-outline-variant dark:border-outline pt-6 flex justify-around items-center opacity-70">
+                    <img class="h-10 object-contain grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACYXaDsWSgwr3ogu6wDeqS9UopReosvw9ZyK2FJFdbcPA5emxAOd2TyUj2u21Z6A70TQuOwG87KizAyaqrfqzPHALcO3IwqtghS-ggq7iLUedby_pP7ytqqOmiQiy-wC91_gSQ4-_zmCmcP08P9PEKyFevW7YxIQrLMXnZjs6fGu6CcT-XROvma1nvv4OpuWGKoV6QQEftnbLp8VOriv-m77eeydhz-t8Aaqy_mOhuPEQy9JXmGgRzux5nfQ4HBW6613hsS1PBzvRS"/>
+                    <img class="h-10 object-contain grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBA-M11CpElUFRcj_og3YrKoFQ5HuwABC0DG72uqzIruog6aJYycIjXHaowJ8j4NDyHI4mLibEbxLEperZ5QNWoKHtmb3TTUsdt5C-1SPEcSoqnJQO74BfTLDEf5ZSfyPoXXHskVLTbH1xdo1u6bJvREgdc6kAAWDYS6NLK_p6a35-qxY9wBJGYIKLTcRvPyAGy-qU9HGv0bqjpc7OcW2gRD_KhAmxJnvdRo2O9OZIw6PrQBltAxtwf4IzMKaikDYKXCKH1hWv6omIZ"/>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-primary dark:bg-tertiary-container text-on-primary dark:text-on-tertiary-container mt-24">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-16 max-w-max-width mx-auto w-full text-left">
+    <div class="space-y-6">
+      <div class="flex items-center gap-3">
+        <img alt="Edumark Logo" class="h-10 w-auto object-contain brightness-0 invert" src="https://lh3.googleusercontent.com/aida/ADBb0ujqbvIXkR4vV-R8j-RzWmFr-pUYrM4qZ0sJTd5RBHHX1-vFoS4_cPVnvnwSWob3m69x7b44_oMRFFrI3ffmE5UeHEb7ilEbD2hfn2lb8YRuTstfZYqbeoc_qy4S9fKgsCsaX92E5qSKpKPEhZXHafo-QukXypODPqYVfhsnPOwUuMHfSoupk9BTzKVZtavQG2U5ZXpO1JfDNKb_FVMjD435Cgd5zptWTefUJPzH4YhgRnFxduABYW61xmoy"/>
+        <span class="font-headline-md text-headline-md font-bold text-white">Edumark</span>
+      </div>
+      <p class="text-on-primary-container dark:text-outline-variant font-body-md">Empowering students through global education and expert consultancy services since 2010.</p>
+      <div class="flex gap-4">
+        <span class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-secondary-fixed hover:text-primary transition-colors cursor-pointer"><span class="material-symbols-outlined">public</span></span>
+        <span class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-secondary-fixed hover:text-primary transition-colors cursor-pointer"><span class="material-symbols-outlined">alternate_email</span></span>
+        <span class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-secondary-fixed hover:text-primary transition-colors cursor-pointer"><span class="material-symbols-outlined">chat_bubble</span></span>
+      </div>
+    </div>
+    <div>
+      <h4 class="text-white font-bold mb-6 uppercase tracking-wider font-body-lg">Our Offices</h4>
+      <ul class="space-y-3">
+        <li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md" href="contact.html">Kathmandu Branch</a></li>
+        <li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md" href="contact.html">Pokhara Branch</a></li>
+        <li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md" href="contact.html">Butwal Branch</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white font-bold mb-6 uppercase tracking-wider font-body-lg">Quick Links</h4>
+      <ul class="space-y-3">
+        <li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md" href="about.html">About Us</a></li>
+        <li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md" href="australia.html">Study in Australia</a></li>
+        <li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md" href="test-prep.html">Test Preparation</a></li>
+        <li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md" href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white font-bold mb-6 uppercase tracking-wider font-body-lg">Contact Us</h4>
+      <div class="space-y-4 text-on-primary-container dark:text-outline-variant font-body-md">
+        <p class="flex items-center gap-3"><span class="material-symbols-outlined text-sm">phone</span> +977-1-4400000</p>
+        <p class="flex items-center gap-3"><span class="material-symbols-outlined text-sm">mail</span> info@edumark.edu.np</p>
+        <p class="flex items-center gap-3"><span class="material-symbols-outlined text-sm">schedule</span> Mon - Fri: 10AM - 6PM</p>
+      </div>
+    </div>
+  </div>
+  <div class="border-t border-outline/20 px-margin-desktop py-8 max-w-max-width mx-auto">
+    <p class="text-center text-on-primary-container dark:text-outline-variant text-sm">© 2026 Edumark Education Consultancy. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+    // Theme toggle logic
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const htmlElement = document.documentElement;
+
+    // Check saved theme or system preference
+    if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        htmlElement.classList.add('dark');
+        htmlElement.classList.remove('light');
+    } else {
+        htmlElement.classList.add('light');
+        htmlElement.classList.remove('dark');
+    }
+
+    themeToggleBtn.addEventListener('click', function() {
+        if (htmlElement.classList.contains('dark')) {
+            htmlElement.classList.remove('dark');
+            htmlElement.classList.add('light');
+            localStorage.setItem('color-theme', 'light');
+        } else {
+            htmlElement.classList.remove('light');
+            htmlElement.classList.add('dark');
+            localStorage.setItem('color-theme', 'dark');
+        }
+    });
+
+    // Mobile menu toggle
+    const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuToggle.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+
+    // Sticky header adjust
+    window.addEventListener('scroll', () => {
+        const header = document.querySelector('header');
+        const nav = header.querySelector('nav');
+        if (window.scrollY > 20) {
+            header.classList.add('shadow-md');
+            nav.classList.replace('h-20', 'h-16');
+            const dropdown = document.querySelector('.absolute.top-\\[80px\\]');
+            if (dropdown) {
+                dropdown.classList.replace('top-[80px]', 'top-[64px]');
+                dropdown.classList.replace('group-hover:top-[70px]', 'group-hover:top-[60px]');
+            }
+        } else {
+            header.classList.remove('shadow-md');
+            nav.classList.replace('h-16', 'h-20');
+            const dropdown = document.querySelector('.absolute.top-\\[64px\\]');
+            if (dropdown) {
+                dropdown.classList.replace('top-[64px]', 'top-[80px]');
+                dropdown.classList.replace('group-hover:top-[60px]', 'group-hover:top-[70px]');
+            }
+        }
+    });
+
+    // Active link highlighting
+    document.getElementById('nav-about').classList.add('text-accent-vibrant', 'dark:text-secondary-fixed-dim', 'font-bold', 'border-accent-vibrant');
+</script>
+</body>
+</html>

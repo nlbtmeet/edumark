@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Study in Australia | Edumark Education Consultancy</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f1f4f7",
+                        "surface-container-highest": "#e0e3e6",
+                        "secondary": "#0058bc",
+                        "surface-variant": "#e0e3e6",
+                        "secondary-fixed": "#d8e2ff",
+                        "on-surface-variant": "#45464d",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#3a4664",
+                        "surface-container": "#ebeef1",
+                        "inverse-primary": "#b9c6ea",
+                        "on-surface": "#181c1e",
+                        "surface-alt": "#F5F8FB",
+                        "surface-container-high": "#e5e8eb",
+                        "surface": "#f7fafd",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#7589b6",
+                        "tertiary-container": "#082047",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#d8e2ff",
+                        "inverse-surface": "#2d3133",
+                        "on-primary-fixed": "#0d1b36",
+                        "navy-muted": "#344871",
+                        "primary-fixed": "#d9e2ff",
+                        "primary-fixed-dim": "#b9c6ea",
+                        "outline": "#75777e",
+                        "primary-container": "#14213d",
+                        "on-secondary": "#ffffff",
+                        "primary": "#000a24",
+                        "on-secondary-fixed-variant": "#004493",
+                        "secondary-container": "#0070eb",
+                        "on-secondary-fixed": "#001a41",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#000a22",
+                        "inverse-on-surface": "#eef1f4",
+                        "on-tertiary-fixed": "#011a41",
+                        "on-secondary-container": "#fefcff",
+                        "outline-variant": "#c5c6ce",
+                        "surface-tint": "#525e7d",
+                        "on-background": "#181c1e",
+                        "accent-vibrant": "#1877F2",
+                        "surface-dim": "#d7dadd",
+                        "tertiary-fixed-dim": "#b2c6f7",
+                        "on-primary-container": "#7c89aa",
+                        "background": "#f7fafd",
+                        "on-tertiary-fixed-variant": "#32466f",
+                        "navy-deep": "#14213D",
+                        "surface-container-lowest": "#ffffff",
+                        "white": "#FFFFFF",
+                        "surface-bright": "#f7fafd",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "80px",
+                        "unit": "4px",
+                        "margin-mobile": "20px",
+                        "max-width": "1280px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Hanken Grotesk"],
+                        "display": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bento-card {
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .bento-card:hover {
+            transform: translateY(-4px);
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-accent-vibrant selection:text-white">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-primary border-b border-outline-variant dark:border-outline fixed top-0 left-0 right-0 z-50">
+<nav class="flex justify-between items-center px-margin-desktop max-w-max-width mx-auto w-full h-20">
+<div class="flex items-center gap-4">
+<img alt="Edumark Logo" class="h-10 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ujqbvIXkR4vV-R8j-RzWmFr-pUYrM4qZ0sJTd5RBHHX1-vFoS4_cPVnvnwSWob3m69x7b44_oMRFFrI3ffmE5UeHEb7ilEbD2hfn2lb8YRuTstfZYqbeoc_qy4S9fKgsCsaX92E5qSKpKPEhZXHafo-QukXypODPqYVfhsnPOwUuMHfSoupk9BTzKVZtavQG2U5ZXpO1JfDNKb_FVMjD435Cgd5zptWTefUJPzH4YhgRnFxduABYW61xmoy"/>
+</div>
+<div class="hidden md:flex items-center gap-8 h-full">
+<a class="text-on-surface-variant dark:text-on-primary-container font-body-md text-body-md hover:text-accent-vibrant transition-colors duration-200" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-on-primary-container font-body-md text-body-md hover:text-accent-vibrant transition-colors duration-200" href="#">About</a>
+<a class="text-accent-vibrant dark:text-secondary-fixed-dim font-bold border-b-2 border-accent-vibrant h-full flex items-center" href="#">Destinations</a>
+<a class="text-on-surface-variant dark:text-on-primary-container font-body-md text-body-md hover:text-accent-vibrant transition-colors duration-200" href="#">Test Prep</a>
+<a class="text-on-surface-variant dark:text-on-primary-container font-body-md text-body-md hover:text-accent-vibrant transition-colors duration-200" href="#">Services</a>
+<a class="text-on-surface-variant dark:text-on-primary-container font-body-md text-body-md hover:text-accent-vibrant transition-colors duration-200" href="#">Contact</a>
+</div>
+<button class="bg-accent-vibrant text-white px-6 py-3 rounded font-label-md text-label-md font-bold scale-95 active:scale-90 transition-transform shadow-sm hover:shadow-md">
+                Book Free Counseling
+            </button>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[600px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Australia Study Destination" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ug7n83tY-O4JbBk5PVRxy-jBfGVt5E2XY4y5oJptirXbCKNK4pRUpwIsF-xYqNPAZmaa6PxrX3mjyF5dbAO-ZkNJLIxAnTG13Q5Ikxy7E5mFPlMqsH_I5r4oNEDhTRH9ZDeAVbvhP1n4uCUxUCrRiyKerwFpgPR1NfO6IrustNBz8Ux4FqpOJaHHc4gF2jWoGcgV0yrn6Ve9l14gCyvjaxUJ07ILXeKdOi-o8zAW26QRHF8szxS8xxxhBE"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/90 to-primary/40"></div>
+</div>
+<div class="relative z-10 px-margin-desktop max-w-max-width mx-auto w-full">
+<div class="max-w-2xl text-white">
+<span class="inline-block bg-accent-vibrant/20 border border-accent-vibrant/30 px-3 py-1 rounded-full text-accent-vibrant font-label-md text-label-md mb-6 backdrop-blur-sm">
+                        Destination Spotlight 2024
+                    </span>
+<h1 class="font-display text-display mb-6">Study in Australia: Your Gateway to Global Excellence</h1>
+<p class="font-body-lg text-body-lg text-surface-container-highest mb-10">
+                        Join over 700,000 international students. Experience world-class education, a vibrant lifestyle, and unmatched post-study career opportunities in the Land Down Under.
+                    </p>
+<div class="flex gap-4">
+<button class="bg-accent-vibrant text-white px-8 py-4 rounded-lg font-label-md text-label-md font-bold hover:brightness-110 transition-all">Start Your Journey</button>
+<button class="border-2 border-white text-white px-8 py-4 rounded-lg font-label-md text-label-md font-bold hover:bg-white/10 transition-all">Download Guide</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Content Area with Sticky Sidebar -->
+<div class="max-w-max-width mx-auto px-margin-desktop py-16 grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<div class="lg:col-span-8 space-y-20">
+<!-- Why Australia Bento Grid -->
+<section>
+<div class="mb-10">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2">Why Choose Australia?</h2>
+<div class="w-20 h-1.5 bg-accent-vibrant rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1: Large -->
+<div class="md:col-span-2 md:row-span-2 bg-surface-container-lowest border border-outline-variant p-8 rounded-xl bento-card shadow-sm flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center text-secondary mb-6 group-hover:bg-accent-vibrant group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">school</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Global Academic Excellence</h3>
+<p class="text-on-surface-variant font-body-md text-body-md leading-relaxed">
+                                    Australia is home to 7 of the world's top 100 universities. The Australian Qualifications Framework (AQF) ensures that your degree is recognized and respected by employers worldwide.
+                                </p>
+</div>
+<div class="mt-8 flex gap-4">
+<div class="bg-surface-container px-4 py-2 rounded text-label-md font-bold">7+ Universities in Top 100</div>
+<div class="bg-surface-container px-4 py-2 rounded text-label-md font-bold">AQF Certified</div>
+</div>
+</div>
+<!-- Card 2: Small -->
+<div class="bg-primary text-white p-8 rounded-xl bento-card shadow-lg flex flex-col justify-between">
+<span class="material-symbols-outlined text-4xl text-accent-vibrant">work</span>
+<div>
+<h3 class="font-headline-md text-headline-md mt-4 mb-2">Work While Studying</h3>
+<p class="text-surface-container-highest font-label-md text-label-md opacity-80">
+                                    Up to 48 hours per fortnight during sessions and unlimited during breaks.
+                                </p>
+</div>
+</div>
+<!-- Card 3: Small -->
+<div class="bg-secondary text-white p-8 rounded-xl bento-card shadow-lg flex flex-col justify-between">
+<span class="material-symbols-outlined text-4xl text-secondary-fixed">diversity_3</span>
+<div>
+<h3 class="font-headline-md text-headline-md mt-4 mb-2">Quality of Life</h3>
+<p class="text-surface-container-highest font-label-md text-label-md opacity-80">
+                                    6 of the world's top 40 student cities are in Australia, offering safety and culture.
+                                </p>
+</div>
+</div>
+<!-- Card 4: Long -->
+<div class="md:col-span-3 bg-white border border-outline-variant p-8 rounded-xl bento-card shadow-sm flex items-center gap-8">
+<div class="flex-shrink-0 w-24 h-24 bg-surface-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-5xl text-accent-vibrant">biotech</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md mb-2">Research &amp; Innovation</h3>
+<p class="text-on-surface-variant font-body-md text-body-md">
+                                    Australia has produced 15 Nobel Laureates and is responsible for inventions like WiFi, Penicillin, and the Bionic Ear. Be part of a culture that values discovery.
+                                </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Costs Section -->
+<section class="space-y-12">
+<div class="mb-10">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2">Estimated Costs of Education</h2>
+<p class="text-on-surface-variant">Planning your budget is crucial for a smooth transition.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Academic Costs -->
+<div class="bg-white rounded-xl border border-outline-variant overflow-hidden shadow-sm">
+<div class="bg-primary-container p-6">
+<h4 class="text-white font-headline-md text-headline-md flex items-center gap-3">
+<span class="material-symbols-outlined">menu_book</span>
+                                    Academic Tuition
+                                </h4>
+</div>
+<div class="divide-y divide-outline-variant">
+<div class="p-4 flex justify-between items-center bg-surface-alt">
+<span class="font-label-md">Vocational (VET)</span>
+<span class="font-bold text-accent-vibrant">AUD 4k - 22k / yr</span>
+</div>
+<div class="p-4 flex justify-between items-center">
+<span class="font-label-md">Undergraduate</span>
+<span class="font-bold text-accent-vibrant">AUD 20k - 45k / yr</span>
+</div>
+<div class="p-4 flex justify-between items-center bg-surface-alt">
+<span class="font-label-md">Postgraduate</span>
+<span class="font-bold text-accent-vibrant">AUD 22k - 50k / yr</span>
+</div>
+<div class="p-4 flex justify-between items-center">
+<span class="font-label-md">Doctoral</span>
+<span class="font-bold text-accent-vibrant">AUD 18k - 42k / yr</span>
+</div>
+</div>
+</div>
+<!-- Living Costs -->
+<div class="bg-white rounded-xl border border-outline-variant overflow-hidden shadow-sm">
+<div class="bg-secondary p-6">
+<h4 class="text-white font-headline-md text-headline-md flex items-center gap-3">
+<span class="material-symbols-outlined">home_pin</span>
+                                    Monthly Expenses
+                                </h4>
+</div>
+<div class="divide-y divide-outline-variant">
+<div class="p-4 flex justify-between items-center bg-surface-alt">
+<span class="font-label-md">Accommodation</span>
+<span class="font-bold text-secondary">AUD 700 - 1,800</span>
+</div>
+<div class="p-4 flex justify-between items-center">
+<span class="font-label-md">Groceries/Eating out</span>
+<span class="font-bold text-secondary">AUD 400 - 800</span>
+</div>
+<div class="p-4 flex justify-between items-center bg-surface-alt">
+<span class="font-label-md">Transport</span>
+<span class="font-bold text-secondary">AUD 120 - 250</span>
+</div>
+<div class="p-4 flex justify-between items-center">
+<span class="font-label-md">Entertainment</span>
+<span class="font-bold text-secondary">AUD 100 - 300</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Infographic -->
+<section class="bg-surface-container-low p-12 rounded-2xl relative overflow-hidden">
+<div class="relative z-10">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-12 text-center">Your Pathway to Success</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+<!-- Connection Line -->
+<div class="hidden md:block absolute top-10 left-0 right-0 h-0.5 bg-outline-variant z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 flex flex-col items-center text-center">
+<div class="w-20 h-20 bg-white border-4 border-accent-vibrant rounded-full flex items-center justify-center font-display text-3xl text-accent-vibrant mb-6 shadow-md">1</div>
+<h4 class="font-headline-md text-headline-md mb-2">Counseling</h4>
+<p class="text-on-surface-variant font-label-md">Personalized profile assessment and course selection.</p>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex flex-col items-center text-center">
+<div class="w-20 h-20 bg-white border-4 border-accent-vibrant rounded-full flex items-center justify-center font-display text-3xl text-accent-vibrant mb-6 shadow-md">2</div>
+<h4 class="font-headline-md text-headline-md mb-2">Admission</h4>
+<p class="text-on-surface-variant font-label-md">Document preparation and university application submission.</p>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex flex-col items-center text-center">
+<div class="w-20 h-20 bg-white border-4 border-accent-vibrant rounded-full flex items-center justify-center font-display text-3xl text-accent-vibrant mb-6 shadow-md">3</div>
+<h4 class="font-headline-md text-headline-md mb-2">Visa</h4>
+<p class="text-on-surface-variant font-label-md">SOP guidance and streamlined student visa processing.</p>
+</div>
+<!-- Step 4 -->
+<div class="relative z-10 flex flex-col items-center text-center">
+<div class="w-20 h-20 bg-accent-vibrant border-4 border-accent-vibrant rounded-full flex items-center justify-center font-display text-3xl text-white mb-6 shadow-md">4</div>
+<h4 class="font-headline-md text-headline-md mb-2">Grant</h4>
+<p class="text-on-surface-variant font-label-md">Visa approval and pre-departure briefings.</p>
+</div>
+</div>
+</div>
+<div class="absolute -bottom-24 -right-24 w-64 h-64 bg-accent-vibrant/5 rounded-full blur-3xl"></div>
+</section>
+</div>
+<!-- Sticky Sidebar Form -->
+<aside class="lg:col-span-4 sticky top-28">
+<div class="bg-white border border-outline-variant p-8 rounded-xl shadow-lg">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Book Free Counseling</h3>
+<p class="text-on-surface-variant font-body-md mb-8">Talk to our Australian education experts today.</p>
+<form class="space-y-6">
+<div>
+<label class="block font-label-md text-label-md mb-2">Full Name</label>
+<input class="w-full px-4 py-3 border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-accent-vibrant/20 focus:border-accent-vibrant transition-all" placeholder="John Doe" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md mb-2">Email Address</label>
+<input class="w-full px-4 py-3 border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-accent-vibrant/20 focus:border-accent-vibrant transition-all" placeholder="john@example.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md mb-2">Desired Course</label>
+<select class="w-full px-4 py-3 border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-accent-vibrant/20 focus:border-accent-vibrant transition-all">
+<option>Information Technology</option>
+<option>Business &amp; Management</option>
+<option>Engineering</option>
+<option>Health &amp; Nursing</option>
+<option>Other</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md mb-2">Message (Optional)</label>
+<textarea class="w-full px-4 py-3 border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-accent-vibrant/20 focus:border-accent-vibrant transition-all" rows="3"></textarea>
+</div>
+<button class="w-full bg-accent-vibrant text-white font-bold py-4 rounded-lg shadow-md hover:brightness-110 active:scale-[0.98] transition-all" type="submit">
+                            Send Request
+                        </button>
+</form>
+<div class="mt-8 pt-8 border-t border-outline-variant text-center">
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-4 uppercase tracking-widest">Connect with us</p>
+<div class="flex justify-center gap-4">
+<button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-accent-vibrant hover:text-white transition-colors">
+<span class="material-symbols-outlined">call</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-accent-vibrant hover:text-white transition-colors">
+<span class="material-symbols-outlined">mail</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-accent-vibrant hover:text-white transition-colors">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+</div>
+</aside>
+</div>
+<!-- Post-Study Work Rights Accent Section -->
+<section class="bg-primary text-white py-24 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-10 pointer-events-none">
+<svg class="w-full h-full fill-white" viewbox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<path d="M44.7,-76.4C58.1,-69.2,69.2,-58.1,76.4,-44.7C83.7,-31.3,87.1,-15.7,85.6,-0.9C84.1,13.9,77.7,27.9,69,40.1C60.3,52.3,49.2,62.8,36.5,70.1C23.8,77.4,9.5,81.6,-4.8,89.9C-19.1,98.2,-38.2,110.7,-53.4,106.3C-68.6,101.9,-79.8,80.7,-86.7,61.4C-93.6,42.1,-96.2,24.8,-96.4,7.6C-96.6,-9.6,-94.5,-26.8,-86.2,-41.8C-77.9,-56.8,-63.3,-69.6,-47.8,-75.7C-32.3,-81.8,-16.1,-81.2,-0.1,-81.1C16,-81,31.3,-83.6,44.7,-76.4Z" transform="translate(100 100)"></path>
+</svg>
+</div>
+<div class="max-w-max-width mx-auto px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-display text-headline-lg text-white mb-8">Post-Study Work Rights (PSW)</h2>
+<p class="font-body-lg text-body-lg text-surface-container-highest mb-10 opacity-90">
+                        Australia offers one of the most generous post-study work visa regimes in the world. As an international graduate, you can live, work and stay in Australia for up to 4-6 years depending on your qualification and study location.
+                    </p>
+<ul class="space-y-6">
+<li class="flex gap-4 items-start">
+<span class="material-symbols-outlined text-accent-vibrant bg-white rounded-full p-1">check</span>
+<div>
+<h5 class="font-bold text-lg">Bachelors/Masters by Coursework</h5>
+<p class="text-surface-container-highest opacity-70">Up to 2-4 years of work rights.</p>
+</div>
+</li>
+<li class="flex gap-4 items-start">
+<span class="material-symbols-outlined text-accent-vibrant bg-white rounded-full p-1">check</span>
+<div>
+<h5 class="font-bold text-lg">Masters by Research</h5>
+<p class="text-surface-container-highest opacity-70">Up to 3-5 years of work rights.</p>
+</div>
+</li>
+<li class="flex gap-4 items-start">
+<span class="material-symbols-outlined text-accent-vibrant bg-white rounded-full p-1">check</span>
+<div>
+<h5 class="font-bold text-lg">Doctoral Degree</h5>
+<p class="text-surface-container-highest opacity-70">Up to 4-6 years of work rights.</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-navy-muted p-8 rounded-2xl flex flex-col items-center justify-center text-center">
+<span class="text-4xl font-display text-accent-vibrant mb-2">90%</span>
+<p class="font-label-md">Graduate Employment Rate</p>
+</div>
+<div class="bg-navy-muted p-8 rounded-2xl flex flex-col items-center justify-center text-center mt-12">
+<span class="text-4xl font-display text-accent-vibrant mb-2">TOP 3</span>
+<p class="font-label-md">Global Study Destinations</p>
+</div>
+<div class="bg-navy-muted p-8 rounded-2xl flex flex-col items-center justify-center text-center -mt-12">
+<span class="text-4xl font-display text-accent-vibrant mb-2">$20k+</span>
+<p class="font-label-md">Avg. Monthly Student Earnings</p>
+</div>
+<div class="bg-navy-muted p-8 rounded-2xl flex flex-col items-center justify-center text-center">
+<span class="text-4xl font-display text-accent-vibrant mb-2">1,100+</span>
+<p class="font-label-md">Institutions to Choose From</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Partner University Logo Grid -->
+<section class="py-24 bg-white">
+<div class="max-w-max-width mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Our Partner Universities</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">We represent hundreds of prestigious institutions across Australia, from Go8 members to regional innovators.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-12 items-center justify-items-center opacity-60 hover:opacity-100 transition-opacity">
+<!-- Placeholder Logos with distinct styles -->
+<div class="w-32 h-16 bg-surface-container-low rounded flex items-center justify-center font-bold text-outline">UNSW</div>
+<div class="w-32 h-16 bg-surface-container-low rounded flex items-center justify-center font-bold text-outline">MONASH</div>
+<div class="w-32 h-16 bg-surface-container-low rounded flex items-center justify-center font-bold text-outline">UQ</div>
+<div class="w-32 h-16 bg-surface-container-low rounded flex items-center justify-center font-bold text-outline">USYD</div>
+<div class="w-32 h-16 bg-surface-container-low rounded flex items-center justify-center font-bold text-outline">UMELB</div>
+<div class="w-32 h-16 bg-surface-container-low rounded flex items-center justify-center font-bold text-outline">ANU</div>
+<div class="w-32 h-16 bg-surface-container-low rounded flex items-center justify-center font-bold text-outline">UTS</div>
+<div class="w-32 h-16 bg-surface-container-low rounded flex items-center justify-center font-bold text-outline">MACQUARIE</div>
+<div class="w-32 h-16 bg-surface-container-low rounded flex items-center justify-center font-bold text-outline">CURTIN</div>
+<div class="w-32 h-16 bg-surface-container-low rounded flex items-center justify-center font-bold text-outline">QUT</div>
+<div class="w-32 h-16 bg-surface-container-low rounded flex items-center justify-center font-bold text-outline">RMIT</div>
+<div class="w-32 h-16 bg-surface-container-low rounded flex items-center justify-center font-bold text-outline">DEAKIN</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-tertiary-container">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-16 max-w-max-width mx-auto">
+<div class="space-y-6">
+<img alt="Edumark Logo" class="h-10 brightness-0 invert" src="https://lh3.googleusercontent.com/aida/ADBb0ujqbvIXkR4vV-R8j-RzWmFr-pUYrM4qZ0sJTd5RBHHX1-vFoS4_cPVnvnwSWob3m69x7b44_oMRFFrI3ffmE5UeHEb7ilEbD2hfn2lb8YRuTstfZYqbeoc_qy4S9fKgsCsaX92E5qSKpKPEhZXHafo-QukXypODPqYVfhsnPOwUuMHfSoupk9BTzKVZtavQG2U5ZXpO1JfDNKb_FVMjD435Cgd5zptWTefUJPzH4YhgRnFxduABYW61xmoy"/>
+<p class="text-on-primary-container dark:text-outline-variant font-body-md text-body-md">
+                    Leading education consultancy empowering students to achieve their global academic dreams through expert guidance and ethical practices.
+                </p>
+</div>
+<div>
+<h4 class="text-white font-headline-md text-headline-md mb-6">Our Locations</h4>
+<ul class="space-y-4">
+<li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md text-body-md" href="#">Kathmandu Branch</a></li>
+<li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md text-body-md" href="#">Pokhara Branch</a></li>
+<li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md text-body-md" href="#">Butwal Branch</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-headline-md text-headline-md mb-6">Support</h4>
+<ul class="space-y-4">
+<li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md text-body-md" href="#">Privacy Policy</a></li>
+<li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md text-body-md" href="#">Terms of Service</a></li>
+<li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors font-body-md text-body-md" href="#">Accreditations</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-headline-md text-headline-md mb-6">Newsletter</h4>
+<p class="text-on-primary-container dark:text-outline-variant font-body-md text-body-md mb-4">Stay updated with the latest visa policies and university intakes.</p>
+<div class="flex">
+<input class="bg-navy-muted border-none rounded-l-lg px-4 py-3 text-white placeholder:text-on-primary-container w-full focus:ring-1 focus:ring-accent-vibrant" placeholder="Your email" type="email"/>
+<button class="bg-accent-vibrant text-white px-4 rounded-r-lg hover:brightness-110 transition-all">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="border-t border-navy-muted py-8 text-center">
+<p class="text-on-primary-container dark:text-outline-variant font-label-sm text-label-sm">
+                © 2024 Edumark Education Consultancy. All rights reserved.
+            </p>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for form submission
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<span class="material-symbols-outlined animate-spin">sync</span> Sending...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.innerHTML = '<span class="material-symbols-outlined">check_circle</span> Sent!';
+                btn.classList.replace('bg-accent-vibrant', 'bg-green-600');
+                setTimeout(() => {
+                    btn.innerHTML = originalText;
+                    btn.classList.replace('bg-green-600', 'bg-accent-vibrant');
+                    btn.disabled = false;
+                    e.target.reset();
+                }, 3000);
+            }, 1500);
+        });
+
+        // Sticky Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-md');
+                header.classList.replace('h-20', 'h-16');
+            } else {
+                header.classList.remove('shadow-md');
+                header.classList.replace('h-16', 'h-20');
+            }
+        });
+    </script>
+</body></html>

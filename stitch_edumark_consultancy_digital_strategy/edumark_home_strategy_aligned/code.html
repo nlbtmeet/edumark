@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Edumark - Start Your Global Journey</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-low": "#f1f4f7",
+                      "surface-container-highest": "#e0e3e6",
+                      "secondary": "#0058bc",
+                      "surface-variant": "#e0e3e6",
+                      "secondary-fixed": "#d8e2ff",
+                      "on-surface-variant": "#45464d",
+                      "on-error-container": "#93000a",
+                      "on-primary-fixed-variant": "#3a4664",
+                      "surface-container": "#ebeef1",
+                      "inverse-primary": "#b9c6ea",
+                      "on-surface": "#181c1e",
+                      "surface-alt": "#F5F8FB",
+                      "surface-container-high": "#e5e8eb",
+                      "surface": "#f7fafd",
+                      "secondary-fixed-dim": "#adc6ff",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-container": "#7589b6",
+                      "tertiary-container": "#082047",
+                      "on-error": "#ffffff",
+                      "tertiary-fixed": "#d8e2ff",
+                      "inverse-surface": "#2d3133",
+                      "on-primary-fixed": "#0d1b36",
+                      "navy-muted": "#344871",
+                      "primary-fixed": "#d9e2ff",
+                      "primary-fixed-dim": "#b9c6ea",
+                      "outline": "#75777e",
+                      "primary-container": "#14213d",
+                      "on-secondary": "#ffffff",
+                      "primary": "#000a24",
+                      "on-secondary-fixed-variant": "#004493",
+                      "secondary-container": "#0070eb",
+                      "on-secondary-fixed": "#001a41",
+                      "on-primary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "tertiary": "#000a22",
+                      "inverse-on-surface": "#eef1f4",
+                      "on-tertiary-fixed": "#011a41",
+                      "on-secondary-container": "#fefcff",
+                      "outline-variant": "#c5c6ce",
+                      "surface-tint": "#525e7d",
+                      "on-background": "#181c1e",
+                      "accent-vibrant": "#1877F2",
+                      "surface-dim": "#d7dadd",
+                      "tertiary-fixed-dim": "#b2c6f7",
+                      "on-primary-container": "#7c89aa",
+                      "background": "#f7fafd",
+                      "on-tertiary-fixed-variant": "#32466f",
+                      "navy-deep": "#14213D",
+                      "surface-container-lowest": "#ffffff",
+                      "white": "#FFFFFF",
+                      "surface-bright": "#f7fafd",
+                      "error": "#ba1a1a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-desktop": "80px",
+                      "unit": "4px",
+                      "margin-mobile": "20px",
+                      "max-width": "1280px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "body-md": ["Hanken Grotesk"],
+                      "label-sm": ["Hanken Grotesk"],
+                      "headline-lg": ["Hanken Grotesk"],
+                      "headline-md": ["Hanken Grotesk"],
+                      "headline-lg-mobile": ["Hanken Grotesk"],
+                      "display": ["Hanken Grotesk"],
+                      "body-lg": ["Hanken Grotesk"],
+                      "label-md": ["Hanken Grotesk"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                      "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-primary border-b border-outline-variant dark:border-outline fixed w-full top-0 z-50">
+<div class="flex justify-between items-center px-margin-desktop max-w-max-width mx-auto w-full h-20">
+<div class="flex items-center gap-4">
+<img alt="Edumark Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ujqbvIXkR4vV-R8j-RzWmFr-pUYrM4qZ0sJTd5RBHHX1-vFoS4_cPVnvnwSWob3m69x7b44_oMRFFrI3ffmE5UeHEb7ilEbD2hfn2lb8YRuTstfZYqbeoc_qy4S9fKgsCsaX92E5qSKpKPEhZXHafo-QukXypODPqYVfhsnPOwUuMHfSoupk9BTzKVZtavQG2U5ZXpO1JfDNKb_FVMjD435Cgd5zptWTefUJPzH4YhgRnFxduABYW61xmoy"/>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-body-md text-accent-vibrant dark:text-secondary-fixed-dim font-bold border-b-2 border-accent-vibrant hover:text-accent-vibrant transition-colors duration-200" href="#">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant transition-colors duration-200" href="#">About</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant transition-colors duration-200" href="#">Destinations</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant transition-colors duration-200" href="#">Test Prep</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant transition-colors duration-200" href="#">Services</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container hover:text-accent-vibrant transition-colors duration-200" href="#">Contact</a>
+</div>
+<button class="bg-accent-vibrant text-white px-6 py-3 rounded font-label-md text-label-md font-bold scale-95 active:scale-90 transition-transform">
+                Book Free Counseling
+            </button>
+</div>
+</nav>
+<main class="mt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[600px] flex items-center overflow-hidden bg-primary">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/80 to-transparent z-10"></div>
+<img alt="Students on campus" class="w-full h-full object-cover" data-alt="A diverse group of university students walking through a historic, sun-drenched European campus with grand stone architecture. The scene is bright and inspiring, with warm morning sunlight casting long shadows and a clear blue sky. The visual style is premium and corporate, utilizing deep navy tones in the shadows to maintain a professional educational atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGFekbbYf4N4sgldTLHjaEHMmc3gZPwsElpRWtwOgAP-GL0lXy3QsLJoEqXhdF2WbXS8t9tFdh7n98MM3dqLd4h3ZIUiLCDkjmn-1q9ijmWrfoFFWGXNczA03BBumndYNXKZxaZlFQcPuRU7XUB7k_P5yJQoWeRjFXF1TYnUDfw7yJ0GKuBcmpuxOZ7XX9LNc2UUA3j0axIx2fIKPmnrNAzlLmDWjiAyQfxXi44ETSQg5OEMfxCi8Id0iDY3jZLt6_nFQofiPjy74h"/>
+</div>
+<div class="relative z-20 px-margin-desktop max-w-max-width mx-auto w-full">
+<div class="max-w-2xl">
+<span class="inline-block bg-secondary text-white px-3 py-1 rounded-sm text-label-md font-label-md mb-6 tracking-wider">GLOBAL EDUCATION PARTNER</span>
+<h1 class="font-display text-display text-white mb-6">Start Your Global <br/><span class="text-secondary-fixed">Journey Today</span></h1>
+<p class="font-body-lg text-body-lg text-on-primary-container mb-8 max-w-lg">Unlock your potential with expert guidance. We help you navigate the complex world of international education with ease and confidence.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-accent-vibrant text-white px-8 py-4 rounded font-label-md text-label-md font-bold hover:bg-secondary transition-colors">Apply Now</button>
+<button class="border-2 border-white text-white px-8 py-4 rounded font-label-md text-label-md font-bold hover:bg-white hover:text-primary transition-all">Explore Destinations</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Search Bar / Quick Find -->
+<section class="relative z-30 -mt-16 px-margin-desktop max-w-max-width mx-auto w-full">
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant shadow-lg grid grid-cols-1 md:grid-cols-4 gap-6 items-end">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Country</label>
+<div class="relative">
+<select class="w-full bg-surface-alt border border-outline-variant p-3 rounded font-body-md focus:border-accent-vibrant focus:ring-1 focus:ring-accent-vibrant appearance-none cursor-pointer">
+<option>Select Country</option>
+<option>Australia</option>
+<option>UK</option>
+<option>USA</option>
+<option>Canada</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 pointer-events-none text-outline">expand_more</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Study Level</label>
+<div class="relative">
+<select class="w-full bg-surface-alt border border-outline-variant p-3 rounded font-body-md focus:border-accent-vibrant focus:ring-1 focus:ring-accent-vibrant appearance-none cursor-pointer">
+<option>Select Level</option>
+<option>Undergraduate</option>
+<option>Postgraduate</option>
+<option>Doctorate</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 pointer-events-none text-outline">expand_more</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Course Interest</label>
+<div class="relative">
+<input class="w-full bg-surface-alt border border-outline-variant p-3 rounded font-body-md focus:border-accent-vibrant focus:ring-1 focus:ring-accent-vibrant" placeholder="Search Courses..." type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-3 text-outline">search</span>
+</div>
+</div>
+<button class="bg-primary text-white w-full h-[50px] rounded font-label-md text-label-md font-bold flex items-center justify-center gap-2 hover:bg-secondary transition-colors">
+                    Find Opportunities
+                </button>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-24 px-margin-desktop max-w-max-width mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">The Edumark Advantage</h2>
+<div class="w-20 h-1 bg-accent-vibrant mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="p-8 bg-white border border-outline-variant rounded-lg text-center hover:shadow-xl transition-shadow group">
+<div class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-accent-vibrant transition-colors">
+<span class="material-symbols-outlined text-accent-vibrant group-hover:text-white text-3xl">verified_user</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">99% Visa Success</h3>
+<p class="text-on-surface-variant">Unmatched track record in securing visas for top-tier global institutions.</p>
+</div>
+<div class="p-8 bg-white border border-outline-variant rounded-lg text-center hover:shadow-xl transition-shadow group">
+<div class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-accent-vibrant transition-colors">
+<span class="material-symbols-outlined text-accent-vibrant group-hover:text-white text-3xl">school</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Certified Counselors</h3>
+<p class="text-on-surface-variant">QEAC and ITAC certified experts with years of regional expertise.</p>
+</div>
+<div class="p-8 bg-white border border-outline-variant rounded-lg text-center hover:shadow-xl transition-shadow group">
+<div class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-accent-vibrant transition-colors">
+<span class="material-symbols-outlined text-accent-vibrant group-hover:text-white text-3xl">handshake</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">End-to-End Support</h3>
+<p class="text-on-surface-variant">From test preparation to post-departure assistance and accommodation.</p>
+</div>
+<div class="p-8 bg-white border border-outline-variant rounded-lg text-center hover:shadow-xl transition-shadow group">
+<div class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-accent-vibrant transition-colors">
+<span class="material-symbols-outlined text-accent-vibrant group-hover:text-white text-3xl">public</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">50+ Partners</h3>
+<p class="text-on-surface-variant">Direct partnerships with prestigious universities across the globe.</p>
+</div>
+</div>
+</section>
+<!-- Top Destinations -->
+<section class="py-24 bg-surface-container-low">
+<div class="px-margin-desktop max-w-max-width mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Top Destinations</h2>
+<p class="text-on-surface-variant mt-2">Explore the world's most popular study hubs</p>
+</div>
+<a class="text-secondary font-label-md text-label-md flex items-center gap-1 hover:underline" href="#">
+                        View All Countries <span class="material-symbols-outlined">chevron_right</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Australia -->
+<div class="group relative overflow-hidden rounded-xl h-[400px] cursor-pointer">
+<img alt="Australia" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0ug7n83tY-O4JbBk5PVRxy-jBfGVt5E2XY4y5oJptirXbCKNK4pRUpwIsF-xYqNPAZmaa6PxrX3mjyF5dbAO-ZkNJLIxAnTG13Q5Ikxy7E5mFPlMqsH_I5r4oNEDhTRH9ZDeAVbvhP1n4uCUxUCrRiyKerwFpgPR1NfO6IrustNBz8Ux4FqpOJaHHc4gF2jWoGcgV0yrn6Ve9l14gCyvjaxUJ07ILXeKdOi-o8zAW26QRHF8szxS8xxxhBE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-white font-headline-md text-headline-md mb-2">Australia</h3>
+<p class="text-on-primary-container text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">Hub of world-class education and lifestyle.</p>
+</div>
+</div>
+<!-- UK -->
+<div class="group relative overflow-hidden rounded-xl h-[400px] cursor-pointer">
+<img alt="UK" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0ug0reivQ8jpuIPhfZBgkxXYe1R3DnYY89Y0dYEzGYla5dwV0YcFrG8j50GuCHqObst169n7crA36o_b5Y3fEKczCmiads07SvD1hm4jUU5hdUFV4YBW3jLDeVAnPAcoUwA-pL7s-LT4iB0eMHYwpap5jphiOgYxO6qaK4IUSW9UvnwV0mjSdSPdxBx1iuuEcKphc0eoUA7al9ibTBknHIA5NYp8_SA2pSsPDeEZDJsivXrZyvMrF7N1vm0H"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-white font-headline-md text-headline-md mb-2">United Kingdom</h3>
+<p class="text-on-primary-container text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">Home to ancient universities and modern innovation.</p>
+</div>
+</div>
+<!-- USA -->
+<div class="group relative overflow-hidden rounded-xl h-[400px] cursor-pointer">
+<img alt="USA" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0uhnN3fUJeCo91pub2KwLbR9kBDQ9E_A-LuFaxy476w2YLKOF1OwiCb4sy_H0c2z1k0cS8KoEDWdBxm_hvCDKEGIH2jJrXLCnuUC6z9UILEoTeG9QvNTfu2SCh-IjHcuQXf8ZuFXi54KjmHyShDZNyzdm8_M5FyyprG-6Qjn3LtOH6cpjx_G125FdeJek7W-8ueLrcWcZf0EfqgTwoR41k3iREYOUWd9KJ49kuXueqi5d8E1tpzAUH6HF7pM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-white font-headline-md text-headline-md mb-2">USA</h3>
+<p class="text-on-primary-container text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">The land of opportunity and Ivy League excellence.</p>
+</div>
+</div>
+<!-- Canada -->
+<div class="group relative overflow-hidden rounded-xl h-[400px] cursor-pointer">
+<img alt="Canada" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0uicLfre3zGku0IErttssfGBCXImMVyHdDGe_zb65Fd_OSZnV7w2b-xJ-dBarkT6Oe70Bz7HAjSgvq9vgRjkC1mUa8VdbW0CmehROHdluWGpawbN2I4vAwDwsaKx1chpjPUHLGKayyhZO766AoHkTh7SNg6yQ7QGl_ETTyfnyA3IE7Uknnak31yIpUWoLuHGAGnJvoooVNlmo2LKw80XOit1J0-B7mifBJAxOlVY0OHtAIyM2X0t9uk66bD2"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-white font-headline-md text-headline-md mb-2">Canada</h3>
+<p class="text-on-primary-container text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">Exemplary academic standards and inclusive culture.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Latest Campaigns -->
+<section class="py-24 px-margin-desktop max-w-max-width mx-auto">
+<div class="bg-primary-container rounded-2xl overflow-hidden flex flex-col md:flex-row items-center">
+<div class="w-full md:w-1/2 p-12 lg:p-20">
+<span class="text-secondary-fixed-dim font-label-md text-label-md mb-4 block uppercase tracking-[0.2em]">Limited Time Offer</span>
+<h2 class="text-white font-display text-4xl lg:text-5xl mb-6 leading-tight">Master Your English With <span class="text-secondary-container">50% Off IELTS</span> Mock Tests</h2>
+<p class="text-on-primary-container font-body-lg text-body-lg mb-10">Get a real exam experience and detailed feedback from certified trainers. Sharpen your skills and boost your confidence before the big day.</p>
+<button class="bg-secondary text-white px-10 py-5 rounded font-label-md text-label-md font-bold hover:bg-accent-vibrant transition-all shadow-lg hover:shadow-secondary/20">Book Your Slot</button>
+</div>
+<div class="w-full md:w-1/2 h-[400px] md:h-auto self-stretch">
+<img alt="IELTS Campaign" class="w-full h-full object-cover" data-alt="A focused student practicing for the IELTS exam in a bright, modern library setting. The image features high-quality wooden textures, books in the background, and soft natural lighting coming from a large window. The color grading uses clean whites and deep blues, reflecting the Edumark brand identity. The student looks determined and scholarly." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy9JWS29fwIQEL5UEhCML0NEYXhbguLCVlXEXpZIk4Q8nEhxJ4GCC__N7-8QEjPFTN5SIvE6CgSduZzmnf_6iXZAbIQbC2HEIPzNhLtAsd2x1Ei0LL64c5N1Gg8-XjZRr8SrnL0oSA-j-kqq0SLYd417vmvTWQfcsl5TNBpr-NGWTCO8diaANoyo8HydNvBgKBGnJwZMdHAbq57I7ePinKiX9_OurfC4W3Mg9rBPcgOQITANSzdk0BWk70nydOM5U7ZDyiKmnJKH2n"/>
+</div>
+</div>
+</section>
+<!-- Success Stories -->
+<section class="py-24 bg-surface-alt">
+<div class="px-margin-desktop max-w-max-width mx-auto text-center">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-16">What Our Students Say</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Testimonial 1 -->
+<div class="bg-white p-10 rounded-xl border border-outline-variant text-left relative">
+<span class="material-symbols-outlined text-secondary-container text-5xl absolute -top-4 -left-4 bg-white p-2 rounded-full">format_quote</span>
+<p class="text-on-surface-variant font-body-md text-body-md mb-8 italic">"Edumark made the entire process so seamless. From university selection to visa approval, their guidance was invaluable. I'm now pursuing my dream in Australia!"</p>
+<div class="flex items-center gap-4">
+<img alt="Student Photo" class="w-16 h-16 rounded-full object-cover ring-2 ring-secondary-fixed" src="https://lh3.googleusercontent.com/aida/ADBb0uhi1vWTyjpaJ6A72xshwAAMvaW8rbe6uVyVkXTu_7dgUkec5KcZPETfuwx0W5JTZGbJbbSSIBy4lPpWFesXtTU-XmLRg0RWLB4ZKhzoZLoC8de2F11RFpbj6JHyUPQ4Uoyn2vdidZZOMDRaWYbOpwlmN3HjVi-3dfpIioYvAVvlKPWX0dlFNlI-MkS95iHTQ9UoHNzkNaCcjZ09NG4Wx5gm3ot79ywvLszJyQCE12cfVLJ-k9nZylrDETYc"/>
+<div>
+<h4 class="font-label-md text-label-md text-primary">Pratiksha Sharma</h4>
+<p class="text-xs text-on-surface-variant uppercase">Monash University, Australia</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-white p-10 rounded-xl border border-outline-variant text-left relative">
+<span class="material-symbols-outlined text-secondary-container text-5xl absolute -top-4 -left-4 bg-white p-2 rounded-full">format_quote</span>
+<p class="text-on-surface-variant font-body-md text-body-md mb-8 italic">"The counselors at Edumark are incredibly knowledgeable. They helped me find a course that perfectly aligned with my career goals and supported my scholarship application."</p>
+<div class="flex items-center gap-4">
+<img alt="Student Photo" class="w-16 h-16 rounded-full object-cover ring-2 ring-secondary-fixed" data-alt="Close-up portrait of a cheerful male international student on a modern university campus during autumn. Warm orange leaves and a brick academic building are blurred in the background. The lighting is golden hour, creating a glowing, positive aesthetic. The image reflects corporate-level clarity and professional education consultancy branding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYRYaS-T93nA82frbNz5cNqzGDt9c7-MbIK9Dl6y-bRmQk0R7N1siasbj5YI5V83uzmBIzSgjXUk6AjrtuwWwS_lnww1puy8ZvLip4AXa4JkVYm9jpsxqvZAQSKGgeXhaRo4yuLuN3cnnJyQMqPBmsvFrEdCxnYiQEd-fiu3vrxPncx1mwNPqb7SKr0FuHmd12Wm0FjDOqgjXLtzcXdB3dvsgsh-CQFDJdqM69S3t0INurPhXr7D-8QkH8gG-AYdtd1bZEyqFCtWPZ"/>
+<div>
+<h4 class="font-label-md text-label-md text-primary">Anish Gurung</h4>
+<p class="text-xs text-on-surface-variant uppercase">UCL, United Kingdom</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-white p-10 rounded-xl border border-outline-variant text-left relative">
+<span class="material-symbols-outlined text-secondary-container text-5xl absolute -top-4 -left-4 bg-white p-2 rounded-full">format_quote</span>
+<p class="text-on-surface-variant font-body-md text-body-md mb-8 italic">"The test prep classes were high quality. I improved my score significantly and felt ready for the real exam. Highly recommended for any serious student."</p>
+<div class="flex items-center gap-4">
+<img alt="Student Photo" class="w-16 h-16 rounded-full object-cover ring-2 ring-secondary-fixed" data-alt="A professional headshot of a female student leader standing in front of a glass-walled modern academic center. The atmosphere is bright, high-key, and professional. She is wearing a smart-casual blazer, and the overall color palette features clean whites and soft grays, punctuated by deep blue accents that align with the Edumark brand colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKk8RYKiZic8BYjp-tMv0aUHgrF1GNqUkI6UPWA4-77PtmCJMLpcZRBFwpfXRaz_xHSq29E6s--u-3iOikGKB_cQnpXhuIyZIbUKouMih7PW6MvUxQPmWOWKE7awNR7oxqf7Iz7IFOXhVuQTF3gjgNCHoMPTLQIJzVoCeWafOUh47L7dcqHikuszb3MWO9kSBcjETjxffUlHZlF0E9m3fAZgJks_BAMyrP3ZOe9yOAIBevOyacVsl6z9yCAhXZSF9In2v7pWMY7I2t"/>
+<div>
+<h4 class="font-label-md text-label-md text-primary">Sita Thapa</h4>
+<p class="text-xs text-on-surface-variant uppercase">University of Toronto, Canada</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Upcoming Events -->
+<section class="py-24 px-margin-desktop max-w-max-width mx-auto">
+<div class="flex flex-col lg:flex-row gap-16 items-center">
+<div class="w-full lg:w-1/2">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Upcoming Global Events</h2>
+<p class="text-on-surface-variant mb-10">Meet directly with university representatives, gain insights into admission processes, and learn about scholarship opportunities.</p>
+<div class="space-y-6">
+<div class="flex gap-6 p-6 bg-white border-l-4 border-l-accent-vibrant border-y border-r border-outline-variant rounded-r-lg group hover:bg-surface transition-colors cursor-pointer">
+<div class="text-center min-w-[70px]">
+<span class="block font-headline-md text-headline-md text-primary">24</span>
+<span class="block text-label-sm text-on-surface-variant uppercase">Nov</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary group-hover:text-secondary transition-colors mb-2">Australian University Seminar 2024</h3>
+<p class="text-on-surface-variant flex items-center gap-2"><span class="material-symbols-outlined text-sm">location_on</span> Hyatt Regency, Kathmandu</p>
+</div>
+</div>
+<div class="flex gap-6 p-6 bg-white border-l-4 border-l-secondary border-y border-r border-outline-variant rounded-r-lg group hover:bg-surface transition-colors cursor-pointer">
+<div class="text-center min-w-[70px]">
+<span class="block font-headline-md text-headline-md text-primary">05</span>
+<span class="block text-label-sm text-on-surface-variant uppercase">Dec</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary group-hover:text-secondary transition-colors mb-2">UK &amp; USA Study Expo</h3>
+<p class="text-on-surface-variant flex items-center gap-2"><span class="material-symbols-outlined text-sm">location_on</span> Edumark Butwal Branch</p>
+</div>
+</div>
+</div>
+<button class="mt-12 text-secondary font-bold flex items-center gap-2 hover:translate-x-2 transition-transform">
+                        See All Events <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="w-full lg:w-1/2 relative">
+<div class="absolute -inset-4 bg-secondary-fixed/30 rounded-2xl rotate-3"></div>
+<div class="relative bg-white p-8 rounded-2xl border border-outline-variant shadow-xl">
+<h3 class="font-headline-md text-headline-md text-primary mb-6">Register for University Seminar</h3>
+<form class="space-y-4">
+<div class="grid grid-cols-2 gap-4">
+<input class="p-3 border border-outline-variant rounded focus:ring-secondary focus:border-secondary w-full" placeholder="Full Name" type="text"/>
+<input class="p-3 border border-outline-variant rounded focus:ring-secondary focus:border-secondary w-full" placeholder="Email" type="email"/>
+</div>
+<input class="p-3 border border-outline-variant rounded focus:ring-secondary focus:border-secondary w-full" placeholder="Phone Number" type="tel"/>
+<select class="p-3 border border-outline-variant rounded focus:ring-secondary focus:border-secondary w-full">
+<option>Preferred Location</option>
+<option>Kathmandu</option>
+<option>Pokhara</option>
+<option>Butwal</option>
+</select>
+<button class="w-full bg-primary text-white py-4 rounded font-bold hover:bg-secondary transition-colors" type="submit">Confirm Registration</button>
+<p class="text-[10px] text-center text-on-surface-variant px-4">By registering, you agree to our Terms of Service and Privacy Policy. We'll send you event updates via email.</p>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-tertiary-container text-on-primary dark:text-on-tertiary-container mt-24">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-16 max-w-max-width mx-auto">
+<div class="space-y-6">
+<img alt="Edumark Logo" class="h-12 w-auto object-contain brightness-0 invert" src="https://lh3.googleusercontent.com/aida/ADBb0ujqbvIXkR4vV-R8j-RzWmFr-pUYrM4qZ0sJTd5RBHHX1-vFoS4_cPVnvnwSWob3m69x7b44_oMRFFrI3ffmE5UeHEb7ilEbD2hfn2lb8YRuTstfZYqbeoc_qy4S9fKgsCsaX92E5qSKpKPEhZXHafo-QukXypODPqYVfhsnPOwUuMHfSoupk9BTzKVZtavQG2U5ZXpO1JfDNKb_FVMjD435Cgd5zptWTefUJPzH4YhgRnFxduABYW61xmoy"/>
+<p class="text-on-primary-container font-body-md text-body-md">Empowering students through global education and expert consultancy services since 2010.</p>
+<div class="flex gap-4">
+<span class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-secondary-fixed hover:text-primary transition-colors cursor-pointer"><span class="material-symbols-outlined">public</span></span>
+<span class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-secondary-fixed hover:text-primary transition-colors cursor-pointer"><span class="material-symbols-outlined">alternate_email</span></span>
+<span class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-secondary-fixed hover:text-primary transition-colors cursor-pointer"><span class="material-symbols-outlined">chat_bubble</span></span>
+</div>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6 uppercase tracking-wider">Our Offices</h4>
+<ul class="space-y-3">
+<li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors" href="#">Kathmandu Branch</a></li>
+<li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors" href="#">Pokhara Branch</a></li>
+<li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors" href="#">Butwal Branch</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6 uppercase tracking-wider">Quick Links</h4>
+<ul class="space-y-3">
+<li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-on-primary-container dark:text-outline-variant hover:text-secondary-fixed transition-colors" href="#">Accreditations</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6 uppercase tracking-wider">Contact Us</h4>
+<div class="space-y-4">
+<p class="text-on-primary-container flex items-center gap-3"><span class="material-symbols-outlined">phone</span> +977-1-4XXXXXX</p>
+<p class="text-on-primary-container flex items-center gap-3"><span class="material-symbols-outlined">mail</span> info@edumark.edu.np</p>
+<p class="text-on-primary-container flex items-center gap-3"><span class="material-symbols-outlined">schedule</span> Mon - Fri: 10AM - 6PM</p>
+</div>
+</div>
+</div>
+<div class="border-t border-outline/20 px-margin-desktop py-8 max-w-max-width mx-auto">
+<p class="text-center text-on-primary-container text-sm">© 2024 Edumark Education Consultancy. All rights reserved.</p>
+</div>
+</footer>
+<script>
+        // Simple scroll interaction for the navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body></html>
